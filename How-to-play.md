@@ -1,98 +1,112 @@
 # How to play
 
-Grandpa Ottavio left you the workshop, Old Berta (a hand-cranked lathe) and a family saying. Your job is to make toothpicks, sell them and reinvest everything to make even more.
+Grandpa Ottavio left you his toothpick workshop together with Old Berta, a hand-cranked lathe that worked with him all his life. Your job is to make toothpicks, sell them and reinvest what you earn to make even more. This page explains the rules that apply from the very start. What changes from act to act is on the pages of each act.
 
 ## The screen
-- **At the top** the diorama: the workshop changes with every purchase. Above it you see your money, the toothpicks made in total and the rate per second. The ☰ button opens the menu.
-- **At the bottom** the tabs. In the first act they are **Workshop** (later **Factory**), **Machine** (after the Water wheel), **Research**, **Balance** and **Archive**. More arrive later.
-- A red number on the Research tab tells how many researches you can buy right now. A dot means there's something new to look at.
-- The (i) next to the titles explain each box with a tap. They can be turned off from the menu.
-- Purchase buttons can be held down: the purchase repeats by itself.
+At the top is the diorama, the animated drawing of the workshop. It changes with every purchase and shows at a glance how the business is growing. Above the diorama you can read how much money you have, how many toothpicks you've made since the start of the game and how many you're making per second. The ☰ button in the top right opens the menu.
+
+At the bottom are the tabs. In the first act there are five. The **Workshop** holds production, sales and log buying. When the business grows it changes its name to **Factory**. The **Machine** opens with the Water wheel research and is where you upgrade Berta. **Research** holds everything you can discover. **Balance** shows how much of every resource comes in and goes out, and the **Archive** keeps grandpa's diary, the events and the statistics. More tabs arrive in later acts.
+
+When a red number shows up on the Research tab, it tells you how many researches you can buy right now. A dot without a number means something new has appeared in that tab.
+
+Next to the box titles you'll find a small (i). Tapping it opens an explanation of that box. When you no longer need them you can turn them off from the menu. Purchase buttons can also be held down, and the purchase repeats until you lift your finger.
 
 ## The basic loop
-1. **Carve**: every tap works a piece on Berta. Tapping the diorama works too. The bigger the Machine, the more toothpicks each tap gives.
-2. **Sell**: you set the price with - and +. The lower it is, the more the market asks for. Your income is shown under the price.
-3. **Buy logs**: a log gives 2,000 toothpicks and some sawdust. The wood price swings: the chart next to the button is red when it rises, green when it falls, yellow when it's flat. Buy when it falls.
-4. **Reinvest**: money and Ideas buy research, Berta's parts and power.
+Everything revolves around four actions that keep repeating.
+
+You start by carving. Every tap on the **Carve** button works a piece on Berta and makes toothpicks, and tapping the diorama does the same. At first a tap is worth a single toothpick, but the stronger the Machine gets, the more toothpicks each tap gives. Each tap is worth about two percent of what the Machine makes in a second, rounded down to 1, 10, 100 and so on.
+
+The toothpicks you make go into your stock and sell by themselves at the price you set with the - and + buttons. The price goes from one cent to 5 euros. The lower it is, the more the market buys. Demand grows very quickly as the price drops, because halving the price makes customers ask for about four times as many. Under the price you can read your income per second, which is the number to watch to know whether the price is right.
+
+To make toothpicks you need logs. Every log becomes 2,000 toothpicks and leaves 3 kg of sawdust. The wood price keeps changing, and the chart next to the buy button shows the last minute of quotes. The line is red while the price is rising, green while it's falling and yellow when it's flat, so the best time to buy is when it's green. Every log you buy pushes the price up a little, and it drifts back down by itself. The button buys a batch of logs worth about one minute of the Machine's work. If you can't afford the whole batch it buys a smaller one.
+
+With money and Ideas you then buy research, upgrades for Berta and power sources, so every round makes more than the last.
 
 ## Resources
 | Resource | What it's for |
 |----------|---------------|
-| Toothpicks | the product: sold from your stock |
-| Money | comes from sales, buys logs, upgrades and research |
-| Logs | the raw material: without wood the Machine stops |
-| Sawdust | the waste from cutting, it runs boilers and turbines |
-| Power | Berta uses it: if it's not enough, production drops by the same share |
-| Ideas | pay for research and have a maximum, the **Ideas total** |
-| Inspiration | gathered only while Ideas are at their total, it pays for creative research and diary pages |
-| Trust | one point at every milestone of toothpicks made, spent on engineers or archives |
-| Notoriety | ad campaigns, every level raises demand |
+| Toothpicks | The product. In Acts I and II they're sold from your stock to make money. |
+| Money | Comes from sales and pays for logs, upgrades, research and power. |
+| Logs | The raw material. With no wood in stock the Machine stops. |
+| Sawdust | The waste from cutting, and it can't be sold. It runs boilers and turbines. |
+| Power | Berta uses it to work. If there isn't enough, production drops by the same share. |
+| Ideas | They pay for research. They pile up to a maximum called the Ideas total. |
+| Inspiration | Gathered only while Ideas are at their total, it pays for the pages of grandpa's diary and some creative research. |
+| Trust | You get a point at every milestone of toothpicks made and spend it on engineers or archives. |
+| Notoriety | It grows with ad campaigns, and every level raises demand. |
 
 ## The Machine
-Berta works in five stages: **Peeling**, **Cutting**, **Pointing**, **Polishing** and **Packing**.
-- At first she does every stage on one piece at a time. Each **level** makes a stage faster (+35%): upgrade the slowest one.
-- With the **Assembly line** research every stage becomes a separate station working on a different piece at the same time. From then on you can also buy extra **stations** for each stage. Production is set by the slowest stage, the bottleneck: you can spot it from the speed shown next to each stage.
-- Some researches let a stage work more pieces per cycle (batches), while conveyor belts and buffer stores remove the waiting between stages.
-- **From workshop to factory** brings **production lines**: the whole chain duplicated, up to 10 lines.
-- Levels and stations have a maximum per stage, which some researches raise.
+Berta works toothpicks in five stages, always in the same order. In **Peeling** the log is softened and cut into thin sheets, in **Cutting** the sheets become sticks, in **Pointing** the tips are made, in **Polishing** the splinters are removed and in **Packing** the toothpicks go into their little boxes.
+
+At first Berta does every stage on one piece at a time and only moves to the next piece when she's finished the previous one. Every **level** bought for a stage makes it 35 percent faster and uses a little more power. The time each stage takes is written next to it, so it always pays to upgrade the slowest one.
+
+The **Assembly line** research changes how things work. Every stage becomes a separate station and they all work at the same time on different pieces, like a real assembly line. From then on you can also buy extra **stations** for each stage. The line's output is set by the slowest stage, which acts as the bottleneck. To spot it, just look at how many toothpicks per second are written next to each stage.
+
+Some researches let a stage work more pieces every cycle. With the Gang shear Cutting works 4, with the Triple grinder Pointing works 3, with the Tumbler Polishing works 3 and with the Packing machine Packing works 5. Without belts between the stages, time is lost in the handovers and the line delivers 60 percent of what it could. Conveyor belts raise that to 80 percent and Buffer stores to 100.
+
+The **From workshop to factory** research brings **production lines**. Each line is a full copy of the assembly line with the same levels and stations. You can have up to 10.
+
+Levels and stations have a maximum for each stage. At first it's 30 levels and 80 stations, and in the next act some researches raise those limits.
 
 ## Power
+Berta uses power, and every extra level and station asks for a bit more. The Power box in the Machine tab shows how much you're using compared to what's available. While the bar is green everything is fine, when it turns yellow you're close to the limit and when it turns red production drops by the same share as the missing power.
+
 | Source | How it works |
 |--------|--------------|
-| Crank | at first Berta only turns while you carve |
-| Water wheel | free power from the stream (3 kW, 20 kW with the Stream dam): the workshop runs by itself |
-| Sawdust boilers | burn sawdust, each gives a few kW |
-| Steam turbines | like boilers, but stronger |
-| Power grid | as many kW as you want, paid per second |
+| Crank | At first there's no power source and Berta only turns while you tap Carve. |
+| Water wheel | It's a research. The stream turns the wheel, which gives 3 kW for free forever. From then on the workshop runs by itself even when you're not tapping. The Stream dam research raises the wheel's power from 3 to 20 kW. |
+| Sawdust boilers | Unlocked by the Sawdust boiler research. Each one gives 3 kW by burning sawdust. With the Pressure boilers research each boiler gives twice the power while burning half the sawdust. |
+| Steam turbines | Unlocked by the Steam turbine research. Each one gives 20 kW and also burns sawdust. |
+| Power grid | Unlocked by the Grid connection research. You can take as many kW as you like, but you pay for them every second and they're expensive. |
 
-The Power box shows usage: green is fine, yellow means you're at the limit, red means reduced production. Boilers and turbines without sawdust only give part of their power.
+Boilers and turbines only turn on to cover the missing power and only work while there's sawdust. When sawdust runs out they give only part of their power, and the box flags it in red.
 
 ## Ideas, research and Trust
-- **Researches** cost Ideas and money and appear when you meet their requirements: the full list is never shown in advance. The list with every effect is on the [Research](Research) page.
-- With the **Technical office** every milestone of toothpicks made gives a **Trust** point: an **engineer** brings Ideas per second, an **archive** raises the Ideas total.
-- When Ideas reach their total you gather **Inspiration**, which buys the pages of **grandpa's diary** (each page also gives Ideas +5%) and creative research.
+**Researches** cost Ideas and money and only appear when you meet their requirements, so the full list is never shown in advance and every new research is a little surprise. Once a research appears, it stays on the list until you buy it. The full list with every effect is on the [Research](Research) page.
 
-## Market
-- After the first customer **Notoriety** and **Market share** appear. Every ad campaign raises demand.
-- With the right research you can export and buy out competitors, which raises your share.
-- **Automatic** log buying comes with the Trusted supplier research: it buys more when the price is low, pauses when you have wood for at least a minute and turns off with its switch.
+Ideas come from **Trust**, which is unlocked by the Technical office research. At every milestone of toothpicks made you earn a Trust point, and the milestones get further and further apart. Each point is spent on an **engineer**, who brings Ideas every second, or on an **archive**, which raises the Ideas total by 40.
 
-## While you're away
-- When you close the app the workshop keeps going at 25% speed, for up to 10 minutes. The Night shift researches stretch the time up to 60 minutes, Trusted foreman raises the speed up to 50%.
-- When you come back a window tells you how much you made.
+When Ideas reach their total they aren't wasted. From then on you gather **Inspiration**, which buys the pages of **grandpa's diary**. Each page tells a piece of his story and raises the Ideas you receive by 5 percent. How many pages you can read depends on the act you're in. Inspiration also pays for a few creative researches such as Slogan and Jingle.
+
+## The market
+When you sell your first thousand toothpicks the first customer arrives, and two new boxes appear at the bottom of the Workshop tab. In **Notoriety** you buy ad campaigns, and every level multiplies demand by 1.4. **Market share** shows how much of the toothpicks sold in the world carry your brand. Later on, with the Export and Acquisitions researches, you can sell worldwide and buy out your competitors. Every competitor you buy raises both your share and demand.
+
+The Trusted supplier research brings **automatic** log buying. It buys more wood when the price is below the average of the last minute and only what's strictly needed when it's high. It pauses when you already have logs for at least a minute of work, and it can be turned off with its switch if you'd rather buy by hand.
+
+## When you close the game
+While the app is closed the workshop keeps working at 25 percent speed for up to 10 minutes. The Night shift researches add 10 minutes per level, up to an hour, and the Trusted foreman researches add 5 percent speed per level, up to half the normal speed. When you come back, a window tells you how much you made in the meantime.
 
 ## Saves and menu
-- The game saves by itself every 30 seconds and when you leave. The menu also has 5 slots to save and load by hand.
-- **Audio**: music and volume.
-- **Accessibility**: theme color, text size (80-140%), letters and diary in print, colorblind colors, carve by holding.
-- **Help**: turn the (i) and the tutorial messages on or off. When off, tutorials can still be read in the Archive.
-- **Numbers**: scientific notation and the table of units.
-- **Google Play Games**: sign-in and achievements (see [Achievements](Achievements)).
-- **Start over**: back to the workshop.
+The game saves by itself every 30 seconds and every time you leave. The menu also has 5 slots to save and load by hand, handy if you want to try a different path without losing the old one.
+
+The menu also holds all the settings. In **Audio** you turn the music on or off and set its volume. In **Accessibility** you choose the theme color and the text size, from 80 to 140 percent, and you can have letters and the diary written in print instead of handwriting. There are also colorblind colors and an option to carve by holding instead of tapping every time. In **Help** you turn the (i) and the tutorial messages on or off, and tutorials can still be read in the Archive. In **Numbers** you choose whether big numbers are shown in scientific notation and you'll find the table of units. **Google Play Games** is where you sign in and see the achievements, described on the [Achievements](Achievements) page. At the bottom, **Start over** takes the game back to grandpa's workshop.
 
 ## Balance and Archive
-- **Balance**: for every resource, how much comes in and goes out per second, item by item.
-- **Archive**: grandpa's diary, the events you've lived, the tutorials and the game statistics.
+**Balance** shows, for every resource, how much comes in and goes out every second, item by item. It's the right place to understand where your logs go or why your sawdust is dropping.
 
-## Number units
-Big numbers get shortened. Each unit is a thousand times the previous one.
+The **Archive** has four sections. In Diary you reread grandpa's letter and pages, Events holds every story card you've already seen grouped by act, Tutorials has the explanations on how to play and Statistics shows the game totals.
 
-| Short | Name | Value |
-|-------|------|-------|
-| M | million | 10^6 |
-| B | billion | 10^9 |
-| T | trillion | 10^12 |
-| Qa | quadrillion | 10^15 |
-| Qi | quintillion | 10^18 |
-| Sx | sextillion | 10^21 |
-| Sp | septillion | 10^24 |
-| Oc | octillion | 10^27 |
-| No | nonillion | 10^30 |
-| Dc | decillion | 10^33 |
+## Reading big numbers
+Below one million, numbers are written in full with a comma between thousands. From one million up the game shortens them with a suffix, and each suffix is a thousand times the previous one. If you choose scientific notation in the menu, the game instead writes the digits followed by an "e" and the number of zeros. Beyond 999.99 Dc scientific notation is always used.
+
+| Short | Name | How it looks in the game | In scientific notation |
+|-------|------|--------------------------|------------------------|
+| M | million | 1.00 M | 1.00e6 |
+| B | billion | 1.00 B | 1.00e9 |
+| T | trillion | 1.00 T | 1.00e12 |
+| Qa | quadrillion | 1.00 Qa | 1.00e15 |
+| Qi | quintillion | 1.00 Qi | 1.00e18 |
+| Sx | sextillion | 1.00 Sx | 1.00e21 |
+| Sp | septillion | 1.00 Sp | 1.00e24 |
+| Oc | octillion | 1.00 Oc | 1.00e27 |
+| No | nonillion | 1.00 No | 1.00e30 |
+| Dc | decillion | 1.00 Dc | 1.00e33 |
+
+For example 2,500,000 toothpicks show up as 2.50 M or, in scientific notation, as 2.50e6.
 
 <details>
-<summary><b>⚠️ Spoiler: what if I run out of money?</b></summary>
+<summary><b>⚠️ Spoiler: what happens if you run out of money</b></summary>
 
-If you're left with no wood, no toothpicks to sell and no money for a log, after a few seconds you go bankrupt. The first two times someone gives you a hand. The third time you start over. The rest is on the [Secrets](Secrets) page.
+If you're left with no wood, no toothpicks to sell and not enough money to buy a log, after a few seconds you go bankrupt. The first two times someone gives you a hand to get going again. The third time you start over. All the details are on the [Secrets](Secrets) page.
 
 </details>

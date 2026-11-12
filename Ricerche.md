@@ -1,137 +1,139 @@
 # Ricerche
 
-Le ricerche si comprano nella scheda Ricerche e compaiono solo quando ne hai i requisiti: le ricerche richieste e, a volte, un traguardo (stecchini prodotti o venduti, segatura, nodi, foreste...). Una volta comparse restano in elenco. Il colore della card indica il ramo.
+Le ricerche si comprano nella scheda Ricerche. Ognuna compare solo quando ne hai i requisiti, che sono quasi sempre una o più ricerche già fatte e a volte anche un traguardo, per esempio un certo numero di stecchini prodotti o venduti. Una volta comparsa, una ricerca resta in elenco finché non la compri. Il colore della scheda della ricerca indica il ramo a cui appartiene.
 
-Negli Atti I e II costano Idee e soldi, dall'Atto III Idee e stecchini. Le ricerche chiave di fine atto si vedono prima, bloccate, con scritto cosa manca per sbloccarle.
+Negli Atti I e II le ricerche costano Idee e soldi. Dall'Atto III costano Idee e stecchini. Le ricerche più importanti, quelle che chiudono un atto, si vedono in anticipo ma bloccate, con scritto cosa ti manca per sbloccarle.
+
+Nelle tabelle la colonna "Quando compare" indica le ricerche che servono prima e gli eventuali traguardi.
 
 ## Atto I
 
-| Ricerca | Ramo | Compare | Effetto |
-|---------|------|---------|---------|
-| Ruota idraulica | Meccanica | 100 stecchini prodotti | energia gratis dal torrente: la Berta lavora da sola, si apre la scheda Macchina |
-| Pentola a vapore | Materiali | dopo Ruota idraulica | Sfogliatura +50% |
-| Lame affilate | Meccanica | Ruota idraulica, 150 prodotti | tutte le fasi +30% |
-| Ufficio tecnico | Ricerca | 300 venduti | la Fiducia si spende in ingegneri (Idee al secondo) e archivi (totale Idee) |
-| Fornitore di fiducia | Commercio | 5 acquisti di tronchi | acquisto automatico dei tronchi |
-| Taglio di precisione | Materiali | Ruota idraulica, 1.500 prodotti | stecchini per tronco +20% |
-| Catena di montaggio | Meccanica | Ruota idraulica, 1.500 prodotti | ogni fase diventa una postazione separata, si comprano postazioni |
-| Caldaia a segatura | Meccanica | Catena di montaggio, 6 kg di segatura | caldaie che bruciano segatura |
-| Nastri trasportatori | Meccanica | dopo Catena di montaggio | efficienza della catena dal 60% all'80% |
-| Allaccio alla rete elettrica | Meccanica | Catena di montaggio, 40.000 € in cassa | energia dalla rete, pagata al secondo |
-| Cesoia multipla | Meccanica | Catena di montaggio, 8.000 prodotti | Taglio: 4 pezzi per ciclo |
-| Magazzini intermedi | Meccanica | Nastri trasportatori, 20.000 prodotti | efficienza della catena al 100% |
-| Affilatrice a tre mole | Meccanica | Catena di montaggio, 15.000 prodotti | Appuntitura: 3 pezzi per ciclo |
-| Caldaie a pressione | Meccanica | Caldaia a segatura, 20.000 prodotti | caldaie con il doppio di energia e metà segatura |
-| Diga sul torrente | Meccanica | Catena di montaggio, 40.000 prodotti | la ruota passa da 3 a 20 kW |
-| Turbina a vapore | Meccanica | Caldaie a pressione, 50.000 prodotti | turbine a vapore, più potenti delle caldaie |
-| Burattatrice | Meccanica | Catena di montaggio, 30.000 prodotti | Levigatura: 3 pezzi per ciclo |
-| Impacchettatrice | Meccanica | Catena di montaggio, 50.000 prodotti | Confezione: 5 pezzi per ciclo |
-| Il trucco di Forster | Creativa | Notorietà 2 | Notorietà +1 |
-| Doppia punta | Materiali | Lame affilate, 20.000 venduti | domanda +25% |
-| Stecchini alla menta | Materiali | Doppia punta, Notorietà 3 | domanda +30% |
-| Slogan | Creativa | 5 di Ispirazione (si paga in Ispirazione) | Notorietà +1 |
-| Jingle | Creativa | Slogan, Notorietà 20 (si paga in Ispirazione) | Notorietà +1 |
-| Turno di notte (5 livelli) | Meccanica | Catena di montaggio, 50.000 venduti, poi il livello prima | +10 minuti di produzione fuori dal gioco a livello, fino a 60 |
-| Da bottega a fabbrica | Meccanica | Catena di montaggio, 120.000 venduti | linee di produzione |
-| Caposquadra fidato (5 livelli) | Meccanica | Da bottega a fabbrica, poi il livello prima | +5% di velocità fuori dal gioco a livello, fino al 50% |
-| Esportazione | Commercio | dopo Da bottega a fabbrica | domanda x3 e quota di mercato +5% |
-| Acquisizioni | Commercio | dopo Esportazione | concorrenti acquistabili in fondo alla scheda Fabbrica |
+| Ricerca | Ramo | Quando compare | Cosa fa |
+|---------|------|----------------|---------|
+| Ruota idraulica | Meccanica | Dopo 100 stecchini prodotti | Il torrente dà alla Berta 3 kW di energia gratis per sempre, così la bottega lavora da sola. Si apre la scheda Macchina. |
+| Pentola a vapore | Materiali | Dopo la Ruota idraulica | La Sfogliatura diventa più veloce del 50 per cento. |
+| Lame affilate | Meccanica | Dopo la Ruota idraulica, con 150 stecchini prodotti | Tutte le fasi diventano più veloci del 30 per cento. |
+| Ufficio tecnico | Ricerca | Con 300 stecchini venduti | Sblocca la Fiducia, che si spende in ingegneri per avere Idee ogni secondo o in archivi per alzare il totale Idee. |
+| Fornitore di fiducia | Commercio | Dopo 5 acquisti di tronchi | Sblocca l'acquisto automatico dei tronchi. |
+| Taglio di precisione | Materiali | Dopo la Ruota idraulica, con 1.500 stecchini prodotti | Ogni tronco dà il 20 per cento di stecchini in più. |
+| Catena di montaggio | Meccanica | Dopo la Ruota idraulica, con 1.500 stecchini prodotti | Ogni fase diventa una postazione separata che lavora insieme alle altre. Da lì si possono comprare postazioni in più. |
+| Caldaia a segatura | Meccanica | Dopo la Catena di montaggio, con 6 kg di segatura prodotta | Sblocca le caldaie, che danno energia bruciando segatura. |
+| Nastri trasportatori | Meccanica | Dopo la Catena di montaggio | L'efficienza della catena passa dal 60 all'80 per cento. |
+| Allaccio alla rete elettrica | Meccanica | Dopo la Catena di montaggio, quando hai 40.000 € in cassa | Sblocca la rete elettrica, che dà tutti i kW che vuoi pagandoli ogni secondo. |
+| Cesoia multipla | Meccanica | Dopo la Catena di montaggio, con 8.000 stecchini prodotti | Il Taglio lavora 4 pezzi a ogni ciclo. |
+| Magazzini intermedi | Meccanica | Dopo i Nastri trasportatori, con 20.000 stecchini prodotti | L'efficienza della catena arriva al 100 per cento. |
+| Affilatrice a tre mole | Meccanica | Dopo la Catena di montaggio, con 15.000 stecchini prodotti | L'Appuntitura lavora 3 pezzi a ogni ciclo. |
+| Caldaie a pressione | Meccanica | Dopo la Caldaia a segatura, con 20.000 stecchini prodotti | Ogni caldaia dà il doppio dell'energia consumando metà della segatura. |
+| Diga sul torrente | Meccanica | Dopo la Catena di montaggio, con 40.000 stecchini prodotti | La potenza della ruota idraulica passa da 3 a 20 kW. |
+| Turbina a vapore | Meccanica | Dopo le Caldaie a pressione, con 50.000 stecchini prodotti | Sblocca le turbine a vapore, che bruciano segatura come le caldaie ma danno 20 kW ciascuna. |
+| Burattatrice | Meccanica | Dopo la Catena di montaggio, con 30.000 stecchini prodotti | La Levigatura lavora 3 pezzi a ogni ciclo. |
+| Impacchettatrice | Meccanica | Dopo la Catena di montaggio, con 50.000 stecchini prodotti | La Confezione lavora 5 pezzi a ogni ciclo. |
+| Il trucco di Forster | Creativa | Con Notorietà 2 | La Notorietà sale di un livello. |
+| Doppia punta | Materiali | Dopo le Lame affilate, con 20.000 stecchini venduti | La domanda cresce del 25 per cento. |
+| Stecchini alla menta | Materiali | Dopo la Doppia punta, con Notorietà 3 | La domanda cresce del 30 per cento. |
+| Slogan | Creativa | Quando hai 5 di Ispirazione. Si paga con l'Ispirazione. | La Notorietà sale di un livello. |
+| Jingle | Creativa | Dopo lo Slogan, con Notorietà 20. Si paga con l'Ispirazione. | La Notorietà sale di un livello. |
+| Turno di notte, in 5 livelli | Meccanica | Il primo dopo la Catena di montaggio con 50.000 stecchini venduti, gli altri dopo il livello precedente | Ogni livello aggiunge 10 minuti al tempo in cui la bottega lavora mentre il gioco è chiuso, fino a un'ora. |
+| Da bottega a fabbrica | Meccanica | Dopo la Catena di montaggio, con 120.000 stecchini venduti | Sblocca le linee di produzione. |
+| Caposquadra fidato, in 5 livelli | Meccanica | Il primo dopo Da bottega a fabbrica, gli altri dopo il livello precedente | Ogni livello aggiunge il 5 per cento alla velocità della bottega mentre il gioco è chiuso, fino alla metà della velocità normale. |
+| Esportazione | Commercio | Dopo Da bottega a fabbrica | La domanda triplica e la quota di mercato sale del 5 per cento. |
+| Acquisizioni | Commercio | Dopo l'Esportazione | In fondo alla scheda Fabbrica compaiono i concorrenti da comprare. |
 
 Il terzo livello di Turno di notte e di Caposquadra fidato compare solo nell'atto successivo.
 
-**Pagina del diario**: ricerca che si ripete, pagata in Ispirazione. Ogni pagina racconta un pezzo della storia del nonno e dà Idee +5%. Quante pagine si possono leggere dipende dall'atto.
+La **pagina del diario** è una ricerca che si può comprare più volte e che si paga con l'Ispirazione. Ogni pagina racconta un pezzo della storia del nonno e aumenta del 5 per cento le Idee. Il numero di pagine che puoi leggere dipende dall'atto in cui ti trovi.
 
 <details>
-<summary><b>⚠️ Spoiler: l'ultima ricerca dell'Atto I</b></summary>
+<summary><b>⚠️ Spoiler sull'ultima ricerca dell'Atto I</b></summary>
 
-| Ricerca | Ramo | Compare | Effetto |
-|---------|------|---------|---------|
-| Studia la muffa in cantina | Biologia | Da bottega a fabbrica, 3.000 kg di segatura prodotta, 200 mln di stecchini in magazzino, 7 mln al secondo | porta all'Atto II |
+| Ricerca | Ramo | Quando compare | Cosa fa |
+|---------|------|----------------|---------|
+| Studia la muffa in cantina | Biologia | Dopo Da bottega a fabbrica, quando hai prodotto 3.000 kg di segatura, hai 200 milioni di stecchini in magazzino e ne produci 7 milioni al secondo | Ti porta all'Atto II. |
 
 </details>
 
 ## Atto II
 
 <details>
-<summary><b>⚠️ Spoiler: le ricerche dell'Atto II</b></summary>
+<summary><b>⚠️ Spoiler sulle ricerche dell'Atto II</b></summary>
 
-| Ricerca | Ramo | Compare | Effetto |
-|---------|------|---------|---------|
-| Innesto micelico | Ricerca | dopo Studia la muffa in cantina | Rete micelica: nodi comprati con la segatura, ognuno dà Idee al secondo |
-| Sclerozi | Ricerca | Innesto micelico, 3 nodi | sclerozi comprati con la segatura, alzano il totale Idee |
-| Castori addestrati | Biologia | dopo Innesto micelico | Sfogliatura a colonia |
-| Termiti scultrici | Biologia | dopo Castori addestrati | Taglio a colonia |
-| Ingranaggi temprati | Meccanica | dopo Termiti scultrici | livelli massimi di ogni fase da 30 a 45 |
-| Capannone sul torrente | Meccanica | dopo Termiti scultrici | postazioni massime per fase da 80 a 150 |
-| Marchio mondiale | Commercio | dopo Termiti scultrici | campagne pubblicitarie massime da 25 a 50 |
-| Coleotteri rosicchiatori | Biologia | dopo Termiti scultrici | Appuntitura a colonia |
-| Lumache lucidanti | Biologia | dopo Coleotteri rosicchiatori | Levigatura a colonia |
-| Api cerarie | Biologia | dopo Lumache lucidanti | Confezione a colonia |
-| Telaio rinforzato | Meccanica | Api cerarie, Ingranaggi temprati | livelli massimi da 45 a 60 |
-| Stanze sotto la cantina | Meccanica | Api cerarie, Ingranaggi temprati, Capannone sul torrente | postazioni massime da 150 a 300 |
-| Betulla rapida | Biologia | dopo Innesto micelico | scheda Serra: filari di betulle che fanno crescere il legno |
-| Innesti | Biologia | Betulla rapida, 10 filari | legno di ogni filare x10 |
-| Innesto a spacco | Biologia | Innesti, 30 filari | legno di ogni filare x10 |
-| Innesto a gemma | Biologia | Innesto a spacco, 60 filari | legno di ogni filare x5 |
-| Bambù | Biologia | Innesto a gemma, 100 mld al secondo | canneti di bambù nella Serra, tanto legno a canneto |
-| Cassetta delle idee | Ricerca | Innesto micelico, totale Idee 900 | Idee al secondo x2 |
-| Scuola serale | Ricerca | Cassetta delle idee, totale Idee 1.600 | Idee al secondo x2 |
-| Morso sottile | Materiali | Castori addestrati, Api cerarie | stecchini per tronco x3 |
-| Fibra dritta | Materiali | Morso sottile, Innesti | stecchini per tronco +50% |
-| Acacia stecchinifera | Biologia | dopo Api cerarie | acacie che fanno crescere stecchini finiti, senza legno né energia |
-| Stecchino-seme | Biologia | Acacia stecchinifera, 10 acacie | una parte della produzione delle acacie si pianta e fa nascere acacie nuove |
-| Fusioni internazionali | Commercio | Acquisizioni, Innesto micelico, totale Idee 1.000 | tre concorrenti globali da comprare: la quota può arrivare al 100% |
-| Wood Wide Web | Ricerca | Stecchino-seme, 30 nodi, 200 filari, 100 mln al secondo | Idee e totale Idee x5, gli ingegneri diventano nodi |
-| Spore della Quiete | Biologia | Wood Wide Web, quota di mercato 100%, 1 bln al secondo, 250 filari, 200 acacie | porta all'Atto III |
+| Ricerca | Ramo | Quando compare | Cosa fa |
+|---------|------|----------------|---------|
+| Innesto micelico | Ricerca | Dopo Studia la muffa in cantina | Sblocca la Rete micelica. Si comprano nodi pagandoli in segatura e ognuno porta Idee ogni secondo. |
+| Sclerozi | Ricerca | Dopo l'Innesto micelico, con 3 nodi | Si comprano sclerozi pagandoli in segatura e ognuno alza il totale Idee. |
+| Castori addestrati | Biologia | Dopo l'Innesto micelico | La Sfogliatura diventa una colonia di castori. |
+| Termiti scultrici | Biologia | Dopo i Castori addestrati | Il Taglio diventa una colonia di termiti. |
+| Ingranaggi temprati | Meccanica | Dopo le Termiti scultrici | Il massimo dei livelli di ogni fase passa da 30 a 45. |
+| Capannone sul torrente | Meccanica | Dopo le Termiti scultrici | Il massimo delle postazioni di ogni fase passa da 80 a 150. |
+| Marchio mondiale | Commercio | Dopo le Termiti scultrici | Il massimo delle campagne pubblicitarie passa da 25 a 50. |
+| Coleotteri rosicchiatori | Biologia | Dopo le Termiti scultrici | L'Appuntitura diventa una colonia di coleotteri. |
+| Lumache lucidanti | Biologia | Dopo i Coleotteri rosicchiatori | La Levigatura diventa una colonia di lumache. |
+| Api cerarie | Biologia | Dopo le Lumache lucidanti | La Confezione diventa una colonia di api. |
+| Telaio rinforzato | Meccanica | Dopo le Api cerarie e gli Ingranaggi temprati | Il massimo dei livelli di ogni fase passa da 45 a 60. |
+| Stanze sotto la cantina | Meccanica | Dopo le Api cerarie, gli Ingranaggi temprati e il Capannone sul torrente | Il massimo delle postazioni di ogni fase passa da 150 a 300. |
+| Betulla rapida | Biologia | Dopo l'Innesto micelico | Apre la scheda Serra con i filari di betulle, che fanno crescere il legno da soli. |
+| Innesti | Biologia | Dopo la Betulla rapida, con 10 filari | Il legno di ogni filare si moltiplica per 10. |
+| Innesto a spacco | Biologia | Dopo gli Innesti, con 30 filari | Il legno di ogni filare si moltiplica ancora per 10. |
+| Innesto a gemma | Biologia | Dopo l'Innesto a spacco, con 60 filari | Il legno di ogni filare si moltiplica per 5. |
+| Bambù | Biologia | Dopo l'Innesto a gemma, quando produci 100 miliardi di stecchini al secondo | Sblocca i canneti di bambù nella Serra. Ogni canneto dà un milione di tronchi al secondo. |
+| Cassetta delle idee | Ricerca | Dopo l'Innesto micelico, con un totale Idee di 900 | Le Idee al secondo raddoppiano. |
+| Scuola serale | Ricerca | Dopo la Cassetta delle idee, con un totale Idee di 1.600 | Le Idee al secondo raddoppiano ancora. |
+| Morso sottile | Materiali | Dopo i Castori addestrati e le Api cerarie | Ogni tronco dà il triplo degli stecchini. |
+| Fibra dritta | Materiali | Dopo il Morso sottile e gli Innesti | Ogni tronco dà il 50 per cento di stecchini in più. |
+| Acacia stecchinifera | Biologia | Dopo le Api cerarie | Sblocca le acacie, che fanno crescere stecchini già finiti senza legno e senza energia. |
+| Stecchino-seme | Biologia | Dopo l'Acacia stecchinifera, con 10 acacie | Una parte degli stecchini delle acacie si pianta e fa nascere acacie nuove. |
+| Fusioni internazionali | Commercio | Dopo le Acquisizioni e l'Innesto micelico, con un totale Idee di 1.000 | Aggiunge tre concorrenti globali da comprare. Con loro la quota di mercato può arrivare al 100 per cento. |
+| Wood Wide Web | Ricerca | Dopo lo Stecchino-seme, con 30 nodi, 200 filari e 100 milioni di stecchini al secondo | Moltiplica per 5 le Idee al secondo e il totale Idee. Gli ingegneri diventano nodi. |
+| Spore della Quiete | Biologia | Dopo il Wood Wide Web, con il 100 per cento del mercato, mille miliardi di stecchini al secondo, 250 filari e 200 acacie | Ti porta all'Atto III. |
 
-Il trucco di Forster, Slogan, Jingle, gli innesti, Bambù, Cassetta delle idee, Scuola serale, Morso sottile e Fibra dritta non si propongono più dall'Atto III: se non li hai comprati, spariscono.
+Dall'Atto III alcune ricerche non vengono più proposte e, se non le hai comprate, spariscono. Sono Il trucco di Forster, Slogan, Jingle, i tre innesti, Bambù, Cassetta delle idee, Scuola serale, Morso sottile e Fibra dritta.
 
 </details>
 
 ## Atto III
 
 <details>
-<summary><b>⚠️ Spoiler: le ricerche dell'Atto III</b></summary>
+<summary><b>⚠️ Spoiler sulle ricerche dell'Atto III</b></summary>
 
-| Ricerca | Ramo | Compare | Effetto |
-|---------|------|---------|---------|
-| Lignificazione | Biologia | inizio dell'atto | scheda Foresta e prime foreste-fabbrica |
-| La Berta seminatrice | Biologia | dopo Lignificazione, finché la vecchia Berta lavora | la Berta pianta una foresta ogni 5 secondi |
-| Cura del bosco | Biologia | Lignificazione, 60 foreste | Spore, Chiome e Radure |
-| Querce | Biologia | dopo Cura del bosco | specie arboree, a partire dalle querce |
-| Sequoie | Biologia | Querce, 50.000 foreste | sblocca le sequoie |
-| Baobab | Biologia | Sequoie, 200.000 foreste | sblocca i baobab |
-| Silvani | Biologia | dopo Querce | Silvani, pagati in segatura |
-| Suolo vivo | Biologia | Lignificazione, 25 foreste | biomassa raccolta x2 |
-| Humus (5 livelli) | Biologia | Suolo vivo, poi il livello prima, da 10 a 160 foreste | stecchini per tonnellata, fino a +160% con tutti e 5 (costa solo Idee) |
-| Rete planetaria | Ricerca | Mangrovie oceaniche, 120 nodi | Idee al secondo x20 e totale Idee x50 |
-| Linfa | Biologia | Suolo vivo, 1.000 foreste | stecchini per tonnellata x2 |
-| Mitosi lignea | Biologia | Lignificazione, 10% della Terra | piantare una foresta costa la metà, foreste massime +50% |
-| Mangrovie oceaniche | Biologia | Lignificazione, 35% della Terra | si raggiungono gli oceani (Terra fino al 70%) |
-| Radici profonde | Biologia | Mangrovie oceaniche, 70% della Terra | si raggiunge il sottosuolo (Terra fino al 100%) |
-| Catapulta gravitazionale | Cosmo | Radici profonde, 100% della Terra | porta all'Atto IV |
+| Ricerca | Ramo | Quando compare | Cosa fa |
+|---------|------|----------------|---------|
+| Lignificazione | Biologia | All'inizio dell'atto | Apre la scheda Foresta e pianta le prime foreste-fabbrica. |
+| La Berta seminatrice | Biologia | Dopo la Lignificazione, finché la vecchia Berta lavora | La Berta pianta una foresta ogni 5 secondi. |
+| Cura del bosco | Biologia | Dopo la Lignificazione, con 60 foreste | Sblocca Sciami di spore, Chiome e Radure. |
+| Querce | Biologia | Dopo la Cura del bosco | Sblocca le specie arboree, a cominciare dalle querce. |
+| Sequoie | Biologia | Dopo le Querce, con 50.000 foreste | Sblocca le sequoie. |
+| Baobab | Biologia | Dopo le Sequoie, con 200.000 foreste | Sblocca i baobab. |
+| Silvani | Biologia | Dopo le Querce | Sblocca i silvani, che si pagano in segatura. |
+| Suolo vivo | Biologia | Dopo la Lignificazione, con 25 foreste | Ogni foresta raccoglie il doppio della biomassa. |
+| Humus, in 5 livelli | Biologia | Il primo dopo il Suolo vivo, gli altri dopo il livello precedente, da 10 a 160 foreste | Ogni tonnellata dà più stecchini, fino al 160 per cento in più con tutti e cinque i livelli. Si paga solo con le Idee. |
+| Rete planetaria | Ricerca | Dopo le Mangrovie oceaniche, con 120 nodi | Le Idee al secondo si moltiplicano per 20 e il totale Idee per 50. |
+| Linfa | Biologia | Dopo il Suolo vivo, con 1.000 foreste | Ogni tonnellata dà il doppio degli stecchini. |
+| Mitosi lignea | Biologia | Dopo la Lignificazione, con il 10 per cento della Terra | Piantare una foresta richiede metà della biomassa e il massimo delle foreste cresce del 50 per cento. |
+| Mangrovie oceaniche | Biologia | Dopo la Lignificazione, con il 35 per cento della Terra | Le foreste arrivano negli oceani e la Terra si può trasformare fino al 70 per cento. |
+| Radici profonde | Biologia | Dopo le Mangrovie oceaniche, con il 70 per cento della Terra | Le foreste arrivano nel sottosuolo e la Terra si può trasformare fino al 100 per cento. |
+| Catapulta gravitazionale | Cosmo | Dopo le Radici profonde, con il 100 per cento della Terra | Ti porta all'Atto IV. |
 
 </details>
 
 ## Atto IV
 
 <details>
-<summary><b>⚠️ Spoiler: le ricerche dell'Atto IV</b></summary>
+<summary><b>⚠️ Spoiler sulle ricerche dell'Atto IV</b></summary>
 
-| Ricerca | Ramo | Compare | Effetto |
-|---------|------|---------|---------|
-| Vele di foglia | Cosmo | inizio dell'atto | scheda Cosmo e primo seme stellare |
-| Gene delle Vele | Cosmo | dopo Vele di foglia | tratto Vele e un punto genetico |
-| Gene della Germinazione | Cosmo | Vele di foglia, 10 semi | tratto Germinazione e un punto |
-| Gene del Raccolto | Cosmo | Vele di foglia, 1.000 semi | tratto Raccolto e un punto |
-| Gene della Corteccia | Cosmo | arrivo del Rovo | tratto Corteccia e un punto |
-| Gene delle Spine | Cosmo | Gene della Corteccia, arrivo del Rovo | tratto Spine e un punto |
-| Bonsai di cometa | Cosmo | Vele di foglia, 10.000 semi | corpi celesti trasformati x2 |
-| Rete stellare | Ricerca | Vele di foglia, 1 mln di semi | Idee e totale Idee x50 |
-| Corteccia ablativa | Cosmo | Gene della Corteccia, 20 scontri persi | effetto della Corteccia x2 |
-| Fotosintesi stellare | Cosmo | Bonsai di cometa, 0,5% dell'universo | replicazione x2 |
-| L'Ultimo Stecchino | Cosmo | Fotosintesi stellare, universo al 100% | porta alla scelta finale |
+| Ricerca | Ramo | Quando compare | Cosa fa |
+|---------|------|----------------|---------|
+| Vele di foglia | Cosmo | All'inizio dell'atto | Apre la scheda Cosmo e lancia il primo seme stellare. |
+| Gene delle Vele | Cosmo | Dopo le Vele di foglia | Sblocca il tratto Vele e ti dà un punto genetico. |
+| Gene della Germinazione | Cosmo | Dopo le Vele di foglia, con 10 semi | Sblocca il tratto Germinazione e ti dà un punto genetico. |
+| Gene del Raccolto | Cosmo | Dopo le Vele di foglia, con 1.000 semi | Sblocca il tratto Raccolto e ti dà un punto genetico. |
+| Gene della Corteccia | Cosmo | Quando arriva il Rovo | Sblocca il tratto Corteccia e ti dà un punto genetico. |
+| Gene delle Spine | Cosmo | Dopo il Gene della Corteccia, quando arriva il Rovo | Sblocca il tratto Spine e ti dà un punto genetico. |
+| Bonsai di cometa | Cosmo | Dopo le Vele di foglia, con 10.000 semi | I semi germogliano anche su asteroidi e comete e i corpi celesti trasformati raddoppiano. |
+| Rete stellare | Ricerca | Dopo le Vele di foglia, con un milione di semi | Le Idee al secondo e il totale Idee si moltiplicano per 50. |
+| Corteccia ablativa | Cosmo | Dopo il Gene della Corteccia, con 20 scontri persi | L'effetto della Corteccia raddoppia. |
+| Fotosintesi stellare | Cosmo | Dopo il Bonsai di cometa, con lo 0,5 per cento dell'universo | I semi si replicano al doppio della velocità. |
+| L'Ultimo Stecchino | Cosmo | Dopo la Fotosintesi stellare, con l'universo al 100 per cento | Porta alla scelta finale. |
 
-Dalla 11ª pagina in poi il diario del nonno si paga in Idee invece che in Ispirazione.
+In questo atto le pagine del diario del nonno dall'undicesima in poi si pagano con le Idee invece che con l'Ispirazione.
 
 </details>

@@ -6,68 +6,73 @@
 <summary><b>⚠️ Spoiler: Act III</b></summary>
 
 ## The Forest
-The cities slowly empty, people walk into the woods and stay there. Nobody needs money anymore: the new currency is the toothpicks in your stock. The goal is to turn **the whole Earth** into forest.
+The cities slowly empty, without panic. People walk into the woods, stay there and say it feels good. Nobody needs money anymore, and the new currency is the toothpicks in your stock. The goal of this act is to turn the whole Earth into forest.
 
 ## What changes
-- No more money: research and purchases are paid with stored toothpicks. Those made in total remain your score.
-- The Machine, the market and the acacias stop. Old Berta, though, keeps making every second the toothpicks she made at the end of Act II, until the forests make twice as many: then the Network wraps around her and the Machine tab disappears.
-- The diorama is the planet seen from orbit, turning green.
+From here on there's no more money. Research and purchases are paid with the toothpicks in your stock, while the total of toothpicks made remains your score. Researches from the previous act that cost money and weren't bought disappear.
+
+The Machine, the market and the acacias stop. Old Berta, though, doesn't stop working. Every second she keeps making the same toothpicks she made at the end of Act II, and she does it until the forests make twice as many. At that point the Network wraps around grandpa's old machine, Berta stops turning and the Machine tab disappears.
+
+The diorama is now the Earth seen from orbit, turning green bit by bit. Tapping it no longer makes anything.
 
 ## Forests
-- **Lignification** opens the Forest tab with the first factory-forests. Every forest harvests biomass (the Earth's living matter) and turns it into toothpicks.
-- **Planted share** (from 0 to 90%): that part of the harvested biomass becomes new forests instead of stored toothpicks. Planting today means producing more tomorrow.
-- Forests have a maximum. You raise it by buying **Clearings**: with clearings full, everything goes into stock.
-- **Berta the Sower** makes old Berta plant a forest every 5 seconds, while she still works. If you don't buy it in time it disappears.
+The first research of the act is **Lignification**. It opens the Forest tab and plants the first 20 factory-forests. Every forest harvests biomass, meaning the Earth's living matter, and turns it into toothpicks and a little sawdust.
+
+The **planted share** decides what to do with the harvested biomass. The part you choose, from none up to 90 percent, becomes new forests instead of toothpicks in stock. It starts at 50 percent. Planting a lot today means producing much more tomorrow, while stockpiling lets you afford research and purchases right away.
+
+Forests do have a maximum, which starts at 50,000. When you reach it no more are planted and all harvested biomass becomes toothpicks in stock. To plant more you have to buy **Clearings**, and each one doubles the maximum.
+
+While old Berta is still working you can also buy the **Berta the Sower** research. Berta plants a forest every 5 seconds, up to the maximum. If you don't buy it before Berta joins the Network, the research disappears.
 
 ## Forest care
-With 60 forests **Forest care** appears, opening three toothpick purchases that compete with each other:
-- **Spore swarms**: forests harvest faster (+15% per level).
-- **Canopies**: more toothpicks from every ton (+15% per level).
-- **Clearings**: the maximum number of forests doubles.
+When you have 60 forests the **Forest care** research appears. It opens three purchases paid in toothpicks that compete with each other, since the toothpicks you spend on one aren't there for the others.
 
-## Species and Sylvans
-- **Oaks**, then **Sequoias** (from 50,000 forests) and **Baobabs** (from 200,000) unlock tree species, bought in levels with toothpicks. Oaks: toothpicks +5% per level. Sequoias: forests total +2% per level. Baobabs: sawdust +15% per level.
-- **Sylvans**: those who went into the woods with the Quiet now take care of them. They're paid in sawdust, competing with the Network, and each makes forests 2% faster.
+**Spore swarms** make forests harvest biomass faster, 15 percent more per level. **Canopies** get more toothpicks out of every ton of biomass, again 15 percent more per level. **Clearings** double the maximum number of forests.
+
+## Tree species and Sylvans
+The **Oaks** research opens tree species. Each species is bought in levels paid with toothpicks and has its own effect. Oaks raise the toothpicks made by 5 percent per level and are cheap, so they're bought often. **Sequoias** unlock with their own research once you have 50,000 forests and raise the maximum number of forests by 2 percent per level. **Baobabs** unlock with their research at 200,000 forests and raise sawdust by 15 percent per level.
+
+The **Sylvans** research unlocks the people who went into the woods with the Quiet and now take care of them. Sylvans are paid in sawdust and each one makes forests 2 percent faster. Since the Network's nodes are also paid in sawdust, you have to choose between faster forests and more Ideas.
 
 ## The Earth's layers
-The "Earth transformed" bar has three layers:
-1. **Land**, up to 35%.
-2. **Oceans**, up to 70%, with the **Ocean mangroves** research. They hold twice the biomass: the bar climbs more slowly.
-3. **Subsoil**, up to 100%, with **Deep roots**. It holds four times the biomass.
+The "Earth transformed" bar shows how much of the planet has already become forest and is split into three layers.
 
-When a layer is done without the next research, only the Earth transformed stops: forests keep producing and growing up to the maximum.
+1. **Land** goes up to 35 percent.
+2. **Oceans** go up to 70 percent and are reached with the **Ocean mangroves** research. They hold twice the biomass of the land, so the bar climbs more slowly.
+3. The **subsoil** goes up to 100 percent and is reached with the **Deep roots** research. It holds four times the biomass of the land.
+
+If you finish a layer before you have the research for the next one, only the Earth transformed bar stops. Forests keep regrowing on the land already covered and keep making toothpicks and sawdust as before. You can also plant new ones up to the maximum.
 
 ## Choices
-| Event | When | Choices |
-|-------|------|---------|
-| The cities | 50% of the Earth | **Absorb them**: biomass x1.3 · **Spare them**: Ideas x1.5 forever |
-| The sea floor | Ocean mangroves research | **Dense mangroves**: toothpicks x1.5 · **Kelp meadows**: biomass x1.5 |
-| Under the crust | Deep roots research | **Giant fungi**: toothpicks x1.5 · **Taproots**: biomass x1.5 |
+Three events in this act ask you to choose between two paths. Each choice lasts for the rest of the game.
+
+| Event | When it arrives | The two choices |
+|-------|-----------------|-----------------|
+| The cities | At 50 percent of the Earth | **Absorb them** multiplies harvested biomass by 1.3. **Spare them** multiplies Ideas by 1.5 forever. |
+| The sea floor | With the Ocean mangroves research | **Dense mangroves** multiplies the toothpicks made by 1.5. **Kelp meadows** multiplies harvested biomass by 1.5. |
+| Under the crust | With the Deep roots research | **Giant fungi** multiplies the toothpicks made by 1.5. **Taproots** multiplies harvested biomass by 1.5. |
 
 ## Other useful research
-- **Living soil**: harvested biomass x2.
-- **Humus** (5 levels, Ideas only): up to +160% toothpicks per ton. A good way to fill the wait at the start of the act.
-- **Sap**: toothpicks per ton x2.
-- **Wood mitosis**: planting a forest costs half, maximum forests +50%.
-- **Planetary network** (120 nodes): Ideas per second x20 and Ideas total x50.
+**Living soil** doubles the biomass each forest harvests. **Humus** is a series of five levels paid only with Ideas. It gets more toothpicks out of every ton, and with all five levels the gain reaches 160 percent more. It's perfect for filling the wait at the start of the act, when toothpicks are scarce but Ideas are plentiful. **Sap** doubles toothpicks per ton. **Wood mitosis** halves the biomass needed to plant a forest and raises the maximum number of forests by 50 percent. **Planetary network**, which appears once you have 120 nodes, multiplies Ideas per second by 20 and the Ideas total by 50.
 
 ## How it ends
-With the Earth at 100% the **Gravitational Catapult** appears: buying it triggers "Solar wind" and leads to [Act IV](Act-IV).
+When the Earth is 100 percent transformed the **Gravitational Catapult** research appears. Buying it triggers the "Solar wind" event and takes you to [Act IV](Act-IV).
 
 ## Events
-| Event | When |
-|-------|------|
-| The Forest | at the start of the act, explains how to play |
-| Grandpa knew | 20% of the Earth |
-| The cities | 50% of the Earth |
-| The buried forest | 75% of the Earth |
-| Berta joins the Network | forests make twice as much as old Berta |
-| The idea materializer | 10th diary page: from then on extra Ideas become toothpicks instead of Inspiration |
+| Event | When it arrives |
+|-------|-----------------|
+| The Forest | At the start of the act, to explain how to play. |
+| Grandpa knew | At 20 percent of the Earth. |
+| The cities | At 50 percent of the Earth. |
+| The buried forest | At 75 percent of the Earth. |
+| Berta joins the Network | When the forests make twice as much as old Berta. |
+| The idea materializer | When you buy the tenth diary page. From then on the extra Ideas, the ones that arrive when you're already at the total, turn into toothpicks instead of Inspiration. |
 
 ## Tips
-- Plant a lot at the start: new forests are the growth of the whole act.
-- When forests are at their maximum, choose between Clearings (more forests), Spore swarms and Canopies (better forests) by looking at the prices.
-- Oaks are cheap and bought often: they're the right purchase while you wait for the rest.
-- Nodes and Sylvans compete for sawdust: Sylvans speed up the forests, nodes speed up Ideas.
+Plant a lot at the start of the act, because new forests are the growth of everything that comes after.
+
+When forests reach their maximum you have to choose between Clearings, which let you plant more forests, and Spore swarms and Canopies, which make the ones you have better. Look at the prices and buy whatever costs least for what it gives.
+
+Oaks are cheap and bought often, so they're the right purchase while you wait to afford the rest.
 
 </details>

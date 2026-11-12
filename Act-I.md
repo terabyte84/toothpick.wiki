@@ -1,42 +1,49 @@
 # Act I
 
-The "Stecchini Ottavio - since 1952" workshop: Old Berta, a water wheel that hasn't turned in years and a damp cellar. You start carving by hand and end up with a factory that sells worldwide.
+The first act takes place in the "Stecchini Ottavio - since 1952" workshop. Inside are Old Berta, a water wheel that hasn't turned in years and a damp cellar that grandpa tells you not to worry about. You start carving by hand one piece at a time and end up with a factory that sells toothpicks all over the world.
 
-The basic mechanics are explained in [How to play](How-to-play).
+The basic rules apply to the whole game and are explained on the [How to play](How-to-play) page. Here you'll find the steps of the act, the events you'll meet and a few tips.
 
 ## The steps
-1. **By hand**: you carve, sell and buy logs. Berta only turns when you tap.
-2. **Water wheel**: the stream turns Berta and the workshop runs by itself. The Machine tab opens.
-3. **Technical office**: Trust brings the first engineers and, with them, Ideas.
-4. **Assembly line**: every stage becomes a station, you buy stations and need more power. Boilers, the dam, turbines and the power grid arrive.
-5. **Market**: after the first customer you invest in notoriety, then in new products (double point, mint).
-6. **From workshop to factory**: production lines. With the first line bought the workshop changes its name.
-7. **Export and Acquisitions**: demand from the whole world and competitors to buy (Stuzzicadenti Brambilla, Mario & Sons, Dentolino), each one raises your market share.
+**By hand.** At first there's no power source. Berta only turns when you tap Carve, and with what you sell you buy logs to keep going.
+
+**The water wheel.** After your first 100 toothpicks the Water wheel research appears. The stream starts turning Berta and the workshop runs by itself even when you're not touching anything. The Machine tab opens, where you upgrade the five stages of production.
+
+**The first Ideas.** Once you've sold 300 toothpicks the Technical office research appears. From then on every milestone of toothpicks made gives you a Trust point, which you spend on engineers to get Ideas or on archives to store more of them.
+
+**The assembly line.** At 1,500 toothpicks made the Assembly line research appears, the biggest turning point of the act. Every stage becomes a station working on its own, you can buy extra stations and production climbs a lot. So does the need for power, and this is where sawdust boilers, the stream dam, steam turbines and the power grid come in.
+
+**The market.** After the first customer you can invest in notoriety with ad campaigns and discover new products such as the double point and mint toothpicks, which raise demand.
+
+**The factory.** The From workshop to factory research brings production lines. When you buy the first line the workshop changes its name. With Export and Acquisitions you then start selling worldwide and buying out your competitors, who are Stuzzicadenti Brambilla, Mario & Sons and Dentolino. Every competitor you buy raises your market share and demand.
 
 ## Events
-| Event | When |
-|-------|------|
-| The first customer | 1,000 toothpicks sold: Notoriety and Market share appear |
-| Berta sings | Water wheel research |
-| New teeth for Berta | first level bought before the Assembly line |
-| One piece at a time | Assembly line research |
-| Two ways to grow | first upgrade bought with the assembly line |
-| Not enough power | the first time power goes red |
-| The stove is empty | the first time boilers or turbines run out of sawdust |
-| Inspiration | the first time Ideas reach their total |
-| Toothpick Inc. | first production line bought |
+| Event | When it arrives |
+|-------|-----------------|
+| The first customer | When you've sold 1,000 toothpicks. Notoriety and Market share appear at the bottom of the Workshop tab. |
+| Berta sings | When you buy the Water wheel research. |
+| New teeth for Berta | When you buy the first level of a stage, before the Assembly line. It explains how levels work. |
+| One piece at a time | When you buy the Assembly line research. |
+| Two ways to grow | When you buy the first upgrade after the Assembly line. It explains the difference between levels and stations. |
+| Not enough power | The first time power runs short and the bar turns red. |
+| The stove is empty | The first time boilers or turbines run out of sawdust. |
+| Inspiration | The first time Ideas reach their total. It explains how Inspiration is gathered. |
+| Toothpick Inc. | When you buy the first production line. |
 
 ## Tips
-- Before the Assembly line upgrade the slowest stage: look at the seconds shown next to each stage.
-- With the assembly line the bottleneck is the stage with the fewest toothpicks per second. Levels and stations use power: keep an eye on the Power box.
-- Buy logs when the chart is green. Automatic buying does the same by itself, but make sure you don't run out of wood.
-- Lower the price when your stock fills up, raise it when it empties.
-- Sawdust can't be sold: keep it for boilers and turbines.
-- Ideas at their total aren't wasted: they become Inspiration for grandpa's diary.
+Before the Assembly line it always pays to upgrade the stage that takes the most seconds, because it slows down all the others. After the assembly line the same logic applies, but you look at the stage making the fewest toothpicks per second.
+
+Every level and every station uses more power. Keep an eye on the Power box, because if the bar turns red you're paying for upgrades that don't deliver what they should.
+
+Buy logs when the price chart is green. Automatic buying makes the same call by itself, but check now and then that you don't run out of wood.
+
+Adjust the selling price often. If your stock fills up, lower it a little. If it empties, you can raise it.
+
+Sawdust can't be sold, so keep it for boilers and turbines. Ideas that reach their total aren't wasted either, because they turn into Inspiration for reading grandpa's diary.
 
 <details>
 <summary><b>⚠️ Spoiler: how Act I ends</b></summary>
 
-As the factory grows, the sawdust in the cellar disappears: in the diorama something white spreads under the floor. Once you've made enough sawdust, have a very full stock and a very high production, the **Study the mold in the cellar** research appears. Buying it triggers the "Something lives beneath the workshop" event and leads to [Act II](Act-II).
+As the factory grows, the sawdust that falls into the cellar disappears. In the diorama something white spreads under the workshop floor. Once you've made 3,000 kg of sawdust, have 200 million toothpicks in stock and make 7 million per second, the **Study the mold in the cellar** research appears. Buying it triggers the "Something lives beneath the workshop" event and takes you to [Act II](Act-II).
 
 </details>

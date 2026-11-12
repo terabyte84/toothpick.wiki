@@ -1,98 +1,112 @@
 # Come si gioca
 
-Il nonno Ottavio ti ha lasciato la bottega, la Vecchia Berta (un tornio a manovella) e un detto di famiglia. Il tuo compito è fare stecchini, venderli e reinvestire tutto per farne sempre di più.
+Il nonno Ottavio ti ha lasciato la sua bottega di stecchini insieme alla Vecchia Berta, un tornio a manovella che ha lavorato con lui per una vita. Il tuo compito è fare stecchini, venderli e reinvestire quello che guadagni per farne sempre di più. Questa pagina spiega le regole che valgono fin dall'inizio. Quello che cambia atto per atto è nelle pagine dei singoli atti.
 
 ## La schermata
-- **In alto** il diorama: la bottega cambia a ogni acquisto. Sopra ci sono i soldi, gli stecchini prodotti in tutto e il ritmo al secondo. Il pulsante ☰ apre il menù.
-- **In basso** le schede. Nel primo atto sono **Bottega** (poi **Fabbrica**), **Macchina** (dopo la Ruota idraulica), **Ricerche**, **Bilancio** e **Archivio**. Più avanti ne arrivano altre.
-- Un numero rosso sulla scheda Ricerche dice quante ricerche puoi comprare subito. Un pallino segnala qualcosa di nuovo da guardare.
-- Le (i) accanto ai titoli spiegano ogni box con un tocco. Si possono spegnere dal menù.
-- I bottoni di acquisto si possono tenere premuti: l'acquisto si ripete da solo.
+In alto c'è il diorama, il disegno animato della bottega. Cambia a ogni acquisto e ti mostra a colpo d'occhio come sta crescendo l'attività. Sopra il diorama leggi quanti soldi hai, quanti stecchini hai prodotto in tutto dall'inizio della partita e quanti ne stai producendo al secondo. Il pulsante ☰ in alto a destra apre il menù.
+
+In basso ci sono le schede. Nel primo atto sono cinque. La **Bottega** raccoglie produzione, vendita e acquisto dei tronchi. Quando l'attività cresce cambia nome e diventa **Fabbrica**. La **Macchina** si apre con la ricerca Ruota idraulica e serve a potenziare la Berta. Le **Ricerche** contengono tutto quello che puoi scoprire. Il **Bilancio** mostra quanto entra e quanto esce di ogni risorsa e l'**Archivio** conserva il diario del nonno, gli eventi e le statistiche. Negli atti successivi arrivano altre schede.
+
+Quando sulla scheda Ricerche compare un numero rosso, ti dice quante ricerche puoi comprare in quel momento. Un pallino senza numero segnala invece che in quella scheda è comparso qualcosa di nuovo da guardare.
+
+Accanto ai titoli dei riquadri trovi una piccola (i). Toccandola si apre una spiegazione di quel riquadro. Se non ti servono più, puoi spegnerle dal menù. I pulsanti di acquisto si possono anche tenere premuti e l'acquisto si ripete da solo finché non alzi il dito.
 
 ## Il ciclo di base
-1. **Intaglia**: ogni tocco lavora un pezzo sulla Berta. Va bene anche toccare il diorama. Più la Macchina cresce, più stecchini dà ogni tocco.
-2. **Vendi**: il prezzo lo decidi tu con - e +. Più è basso, più il mercato ne chiede. Sotto il prezzo vedi l'incasso.
-3. **Compra tronchi**: un tronco dà 2.000 stecchini e un po' di segatura. Il prezzo del legno oscilla: il grafico accanto al pulsante è rosso quando sale, verde quando scende, giallo quando è fermo. Conviene comprare quando scende.
-4. **Reinvesti**: soldi e Idee comprano ricerche, componenti della Berta ed energia.
+Tutto ruota attorno a quattro azioni che si ripetono.
 
-## Risorse
+Si comincia intagliando. Ogni tocco sul pulsante **Intaglia** lavora un pezzo sulla Berta e produce stecchini, e lo stesso succede toccando direttamente il diorama. All'inizio un tocco vale un solo stecchino, ma più la Macchina diventa potente più stecchini dà ogni tocco. Ogni tocco vale circa il due per cento di quello che la Macchina produce in un secondo, arrotondato per difetto a 1, 10, 100 e così via.
+
+Gli stecchini prodotti finiscono in magazzino e si vendono da soli al prezzo che scegli tu con i pulsanti - e +. Il prezzo va da un centesimo a 5 euro. Più è basso, più il mercato ne compra. La domanda cresce molto in fretta quando il prezzo scende, perché dimezzando il prezzo i clienti ne chiedono circa quattro volte tanti. Sotto il prezzo leggi l'incasso al secondo, che è il numero da guardare per capire se il prezzo è quello giusto.
+
+Per produrre servono tronchi. Ogni tronco diventa 2.000 stecchini e lascia 3 kg di segatura. Il prezzo del legno cambia di continuo e il grafico accanto al pulsante di acquisto mostra l'ultimo minuto di quotazioni. La linea è rossa quando il prezzo sta salendo, verde quando sta scendendo e gialla quando è fermo, quindi conviene comprare quando è verde. Ogni tronco che compri fa salire un po' il prezzo, che poi torna a scendere da solo. Il pulsante compra un lotto di tronchi pari a circa un minuto di lavoro della Macchina. Se non hai abbastanza soldi per il lotto intero ne compra uno più piccolo.
+
+Con i soldi e con le Idee si comprano poi ricerche, potenziamenti della Berta e fonti di energia, così ogni giro produce più del precedente.
+
+## Le risorse
 | Risorsa | A cosa serve |
 |---------|--------------|
-| Stecchini | il prodotto: si vendono dal magazzino |
-| Denaro | arriva dalle vendite, compra tronchi, potenziamenti e ricerche |
-| Tronchi | la materia prima: senza legno la Macchina si ferma |
-| Segatura | lo scarto del taglio, fa andare caldaie e turbine |
-| Energia | la Berta la consuma: se non basta, la produzione cala nella stessa misura |
-| Idee | pagano le ricerche e hanno un totale massimo, il **totale Idee** |
-| Ispirazione | si raccoglie solo con le Idee al totale e paga le ricerche creative e le pagine del diario |
-| Fiducia | un punto a ogni traguardo di stecchini prodotti, da spendere in ingegneri o archivi |
-| Notorietà | le campagne pubblicitarie, ogni livello alza la domanda |
+| Stecchini | Sono il prodotto. Negli Atti I e II si vendono dal magazzino per fare soldi. |
+| Denaro | Arriva dalle vendite e paga tronchi, potenziamenti, ricerche ed energia. |
+| Tronchi | Sono la materia prima. Senza legno in magazzino la Macchina si ferma. |
+| Segatura | È lo scarto del taglio e non si vende. Fa funzionare caldaie e turbine. |
+| Energia | La Berta la consuma per lavorare. Se non basta, la produzione cala nella stessa misura. |
+| Idee | Pagano le ricerche. Si accumulano fino a un massimo che si chiama totale Idee. |
+| Ispirazione | Si raccoglie solo quando le Idee sono al totale e paga le pagine del diario del nonno e alcune ricerche creative. |
+| Fiducia | Arriva un punto a ogni traguardo di stecchini prodotti e si spende in ingegneri o archivi. |
+| Notorietà | Sale con le campagne pubblicitarie e ogni livello fa crescere la domanda. |
 
 ## La Macchina
-La Berta lavora in cinque fasi: **Sfogliatura**, **Taglio**, **Appuntitura**, **Levigatura** e **Confezione**.
-- All'inizio fa tutte le fasi su un pezzo alla volta. Ogni **livello** rende una fase più veloce (+35%): conviene potenziare la più lenta.
-- Con la ricerca **Catena di montaggio** ogni fase diventa una postazione separata e lavora un pezzo diverso nello stesso momento. Da lì si comprano anche **postazioni** in più per ogni fase. La produzione la decide la fase più lenta, il collo di bottiglia: si riconosce dalla velocità scritta accanto a ogni fase.
-- Alcune ricerche fanno lavorare a una fase più pezzi per ciclo (lotti), i nastri e i magazzini intermedi tolgono le attese tra una fase e l'altra.
-- Con **Da bottega a fabbrica** arrivano le **linee di produzione**: tutta la catena duplicata, fino a 10 linee.
-- Livelli e postazioni hanno un massimo per fase, che alcune ricerche alzano.
+La Berta lavora gli stecchini in cinque fasi, sempre nello stesso ordine. Nella **Sfogliatura** il tronco viene ammorbidito e tagliato in fogli sottili, nel **Taglio** i fogli diventano bastoncini, nell'**Appuntitura** si fanno le punte, nella **Levigatura** si tolgono le schegge e nella **Confezione** gli stecchini finiscono nelle scatolette.
 
-## Energia
+All'inizio la Berta fa tutte le fasi su un pezzo alla volta e passa al pezzo successivo solo quando ha finito il precedente. Ogni **livello** comprato per una fase la rende più veloce del 35 per cento e consuma un po' più di energia. Accanto a ogni fase è scritto quanto tempo impiega, quindi conviene sempre potenziare quella più lenta.
+
+Con la ricerca **Catena di montaggio** il funzionamento cambia. Ogni fase diventa una postazione separata e tutte lavorano nello stesso momento su pezzi diversi, come in una vera catena. Da qui in poi puoi comprare anche **postazioni** in più per ogni fase. La produzione della catena la decide la fase più lenta, che fa da collo di bottiglia. Per riconoscerla basta guardare quanti stecchini al secondo è scritto accanto a ogni fase.
+
+Alcune ricerche permettono a una fase di lavorare più pezzi a ogni ciclo. Con la Cesoia multipla il Taglio ne lavora 4, con l'Affilatrice a tre mole l'Appuntitura ne lavora 3, con la Burattatrice la Levigatura ne lavora 3 e con l'Impacchettatrice la Confezione ne lavora 5. Senza nastri tra una fase e l'altra si perde tempo nei passaggi e la catena rende il 60 per cento di quello che potrebbe. I Nastri trasportatori la portano all'80 per cento e i Magazzini intermedi al 100.
+
+Con la ricerca **Da bottega a fabbrica** arrivano le **linee di produzione**. Ogni linea è una copia completa della catena con gli stessi livelli e le stesse postazioni. Se ne possono avere fino a 10.
+
+Livelli e postazioni hanno un massimo per ogni fase. All'inizio sono 30 livelli e 80 postazioni, poi nell'atto successivo alcune ricerche alzano questi limiti.
+
+## L'energia
+La Berta consuma energia, e ogni livello e ogni postazione in più ne chiede un po' di più. Il riquadro Energia nella scheda Macchina mostra quanta ne stai usando rispetto a quella disponibile. Finché la barra è verde va tutto bene, quando diventa gialla sei vicino al limite e quando diventa rossa la produzione cala nella stessa proporzione dell'energia che manca.
+
 | Fonte | Come funziona |
 |-------|---------------|
-| Manovella | all'inizio la Berta gira solo mentre intagli |
-| Ruota idraulica | energia gratis dal torrente (3 kW, 20 kW con la Diga sul torrente): la bottega lavora da sola |
-| Caldaie a segatura | bruciano segatura, ognuna dà qualche kW |
-| Turbine a vapore | come le caldaie, più potenti |
-| Rete elettrica | quanti kW vuoi, pagati al secondo |
+| Manovella | All'inizio non c'è nessuna fonte di energia e la Berta gira solo mentre tocchi Intaglia. |
+| Ruota idraulica | È una ricerca. Il torrente fa girare la ruota, che dà 3 kW gratis per sempre. Da quel momento la bottega lavora da sola anche mentre non tocchi. La ricerca Diga sul torrente porta la potenza della ruota da 3 a 20 kW. |
+| Caldaie a segatura | Si sbloccano con la ricerca Caldaia a segatura. Ognuna dà 3 kW bruciando segatura. Con la ricerca Caldaie a pressione ogni caldaia dà il doppio dell'energia consumando metà della segatura. |
+| Turbine a vapore | Si sbloccano con la ricerca Turbina a vapore. Ognuna dà 20 kW e brucia anche lei segatura. |
+| Rete elettrica | Si sblocca con la ricerca Allaccio alla rete elettrica. Puoi prendere tutti i kW che vuoi, ma li paghi ogni secondo e costano parecchio. |
 
-Il box Energia mostra l'utilizzo: verde va bene, giallo sei al limite, rosso vuol dire produzione ridotta. Caldaie e turbine senza segatura rendono solo in parte.
+Caldaie e turbine si accendono solo per coprire l'energia che manca e lavorano solo finché c'è segatura. Quando la segatura finisce danno solo una parte della loro energia, e il riquadro lo segnala in rosso.
 
 ## Idee, ricerche e Fiducia
-- Le **ricerche** costano Idee e soldi e compaiono quando ne hai i requisiti: l'elenco completo non si vede mai in anticipo. L'elenco con gli effetti è nella pagina [Ricerche](Ricerche).
-- Con l'**Ufficio tecnico** ogni traguardo di stecchini prodotti dà un punto di **Fiducia**: un **ingegnere** porta Idee al secondo, un **archivio** alza il totale Idee.
-- Quando le Idee arrivano al totale si raccoglie **Ispirazione**, che compra le pagine del **diario del nonno** (ogni pagina dà anche Idee +5%) e le ricerche creative.
+Le **ricerche** costano Idee e soldi e compaiono solo quando ne hai i requisiti, quindi l'elenco completo non si vede mai in anticipo e ogni ricerca nuova è una piccola sorpresa. Una volta comparsa, una ricerca resta in elenco finché non la compri. L'elenco completo con tutti gli effetti è nella pagina [Ricerche](Ricerche).
 
-## Mercato
-- Dopo il primo cliente compaiono **Notorietà** e **Quota di mercato**. Ogni campagna pubblicitaria alza la domanda.
-- Con le ricerche giuste puoi esportare e comprare i concorrenti, che fanno salire la quota.
-- L'**acquisto automatico** dei tronchi arriva con la ricerca Fornitore di fiducia: compra di più quando il prezzo è basso, si mette in pausa quando in magazzino c'è legno per almeno un minuto e si spegne con il suo interruttore.
+Le Idee arrivano dalla **Fiducia**, che si sblocca con la ricerca Ufficio tecnico. A ogni traguardo di stecchini prodotti guadagni un punto di Fiducia, e i traguardi sono sempre più lontani. Ogni punto si spende in un **ingegnere**, che porta Idee ogni secondo, oppure in un **archivio**, che alza di 40 il totale Idee.
 
-## Fuori dal gioco
-- Quando chiudi l'app la bottega va avanti al 25% della velocità, per al massimo 10 minuti. Le ricerche Turno di notte allungano il tempo fino a 60 minuti, Caposquadra fidato alza la velocità fino al 50%.
-- Al rientro una finestra dice quanto hai prodotto.
+Quando le Idee arrivano al totale non vanno sprecate. Da quel momento raccogli **Ispirazione**, che serve a comprare le pagine del **diario del nonno**. Ogni pagina racconta un pezzo della sua storia e aumenta del 5 per cento le Idee che ricevi. Quante pagine puoi leggere dipende dall'atto in cui ti trovi. L'Ispirazione paga anche alcune ricerche creative come Slogan e Jingle.
+
+## Il mercato
+Quando vendi i primi mille stecchini arriva il primo cliente, e in fondo alla scheda Bottega compaiono due riquadri nuovi. Nella **Notorietà** compri campagne pubblicitarie e ogni livello moltiplica la domanda per 1,4. Nella **Quota di mercato** vedi quale parte degli stecchini venduti nel mondo porta il tuo marchio. Più avanti, con le ricerche Esportazione e Acquisizioni, puoi vendere in tutto il mondo e comprare i concorrenti. Ogni concorrente comprato fa salire la quota e la domanda.
+
+Con la ricerca Fornitore di fiducia arriva l'**acquisto automatico** dei tronchi. Compra più legno quando il prezzo è più basso della media dell'ultimo minuto e solo lo stretto necessario quando è alto. Si mette in pausa quando in magazzino hai già tronchi per almeno un minuto di lavoro e si può spegnere con il suo interruttore se preferisci comprare a mano.
+
+## Quando chiudi il gioco
+Mentre l'app è chiusa la bottega continua a lavorare al 25 per cento della velocità per un massimo di 10 minuti. Le ricerche Turno di notte allungano questo tempo di 10 minuti per ogni livello, fino a un'ora, e le ricerche Caposquadra fidato alzano la velocità del 5 per cento per ogni livello, fino alla metà della velocità normale. Quando torni, una finestra ti dice quanto hai prodotto nel frattempo.
 
 ## Salvataggi e menù
-- La partita si salva da sola ogni 30 secondi e quando esci. Nel menù ci sono anche 5 slot per salvare e caricare a mano.
-- **Audio**: musica e volume.
-- **Accessibilità**: colore del tema, dimensione del testo (80-140%), lettere e diario in stampatello, colori per daltonici, Intaglia tenendo premuto.
-- **Aiuto**: accendi o spegni le (i) e i messaggi dei tutorial. Spenti, i tutorial restano da leggere nell'Archivio.
-- **Numeri**: notazione scientifica e tabella delle unità.
-- **Google Play Games**: accesso e obiettivi (vedi [Obiettivi](Obiettivi)).
-- **Ricomincia da capo**: riparte dalla bottega.
+La partita si salva da sola ogni 30 secondi e ogni volta che esci dal gioco. Nel menù trovi anche 5 posti per salvare e caricare a mano, utili se vuoi provare una strada diversa senza perdere quella vecchia.
 
-## Bilancio e Archivio
-- **Bilancio**: per ogni risorsa quanto entra e quanto esce al secondo, voce per voce.
-- **Archivio**: il diario del nonno, gli eventi già vissuti, i tutorial e le statistiche della partita.
+Nel menù ci sono poi tutte le impostazioni. In **Audio** accendi o spegni la musica e ne regoli il volume. In **Accessibilità** scegli il colore del tema e la grandezza del testo, dall'80 al 140 per cento, e puoi far scrivere le lettere e il diario in stampatello invece che in corsivo. Ci sono anche i colori per daltonici e l'opzione per intagliare tenendo premuto invece di toccare ogni volta. In **Aiuto** accendi o spegni le (i) e i messaggi dei tutorial, che restano comunque leggibili nell'Archivio. In **Numeri** scegli se vedere i numeri grandi in notazione scientifica e trovi la tabella delle unità. Da **Google Play Games** accedi al tuo account e vedi gli obiettivi, descritti nella pagina [Obiettivi](Obiettivi). In fondo c'è **Ricomincia da capo**, che riporta la partita alla bottega del nonno.
 
-## Le unità dei numeri
-I numeri grandi si accorciano. Ogni unità vale mille volte la precedente.
+## Il Bilancio e l'Archivio
+Il **Bilancio** mostra per ogni risorsa quanto entra e quanto esce ogni secondo, voce per voce. È il posto giusto per capire dove vanno i tronchi o perché la segatura sta calando.
 
-| Sigla | Nome | Valore |
-|-------|------|--------|
-| mln | milione | 10^6 |
-| mld | miliardo | 10^9 |
-| bln | bilione | 10^12 |
-| bld | biliardo | 10^15 |
-| trl | trilione | 10^18 |
-| trd | triliardo | 10^21 |
-| qrl | quadrilione | 10^24 |
-| qrd | quadriliardo | 10^27 |
-| qnl | quintilione | 10^30 |
-| qnd | quintiliardo | 10^33 |
+L'**Archivio** ha quattro sezioni. Nel Diario rileggi la lettera e le pagine del nonno, in Eventi trovi tutte le carte della storia che hai già visto divise per atto, in Tutorial ci sono le spiegazioni su come si gioca e nelle Statistiche i totali della partita.
+
+## Come si leggono i numeri grandi
+Sotto il milione i numeri si scrivono per intero, con il punto per separare le migliaia. Dal milione in su il gioco li accorcia con una sigla, e ogni sigla vale mille volte la precedente. Se nel menù scegli la notazione scientifica, il gioco scrive invece la cifra seguita da una "e" e dal numero di zeri. Oltre i 999,99 qnd la notazione scientifica si usa sempre.
+
+| Sigla | Nome | Come appare nel gioco | In notazione scientifica |
+|-------|------|-----------------------|--------------------------|
+| mln | milione | 1,00 mln | 1,00e6 |
+| mld | miliardo | 1,00 mld | 1,00e9 |
+| bln | bilione | 1,00 bln | 1,00e12 |
+| bld | biliardo | 1,00 bld | 1,00e15 |
+| trl | trilione | 1,00 trl | 1,00e18 |
+| trd | triliardo | 1,00 trd | 1,00e21 |
+| qrl | quadrilione | 1,00 qrl | 1,00e24 |
+| qrd | quadriliardo | 1,00 qrd | 1,00e27 |
+| qnl | quintilione | 1,00 qnl | 1,00e30 |
+| qnd | quintiliardo | 1,00 qnd | 1,00e33 |
+
+Per esempio 2.500.000 stecchini compaiono come 2,50 mln oppure, in notazione scientifica, come 2,50e6.
 
 <details>
-<summary><b>⚠️ Spoiler: e se finisco i soldi?</b></summary>
+<summary><b>⚠️ Spoiler su cosa succede se finisci i soldi</b></summary>
 
-Se resti senza legno, senza stecchini da vendere e senza soldi per un tronco, dopo qualche secondo arriva la bancarotta. Le prime due volte qualcuno ti dà una mano. La terza si ricomincia da capo. Il resto è nella pagina [Segreti](Segreti).
+Se resti senza legno, senza stecchini da vendere e senza abbastanza soldi per comprare un tronco, dopo qualche secondo arriva la bancarotta. Le prime due volte qualcuno ti dà una mano per ripartire. Alla terza si ricomincia da capo. Tutti i dettagli sono nella pagina [Segreti](Segreti).
 
 </details>

@@ -3,71 +3,76 @@
 > ⚠️ Questa pagina racconta l'Atto III. Se vuoi scoprirlo giocando, fermati qui.
 
 <details>
-<summary><b>⚠️ Spoiler: l'Atto III</b></summary>
+<summary><b>⚠️ Spoiler sull'Atto III</b></summary>
 
 ## La Foresta
-Le città si svuotano piano, la gente va nei boschi e ci resta. Il denaro non serve più a nessuno: la nuova moneta sono gli stecchini in magazzino. L'obiettivo è trasformare in bosco **tutta la Terra**.
+Le città si svuotano piano, senza panico. La gente va nei boschi, ci resta e dice che si sta bene. Il denaro non serve più a nessuno e la nuova moneta sono gli stecchini che hai in magazzino. L'obiettivo di questo atto è trasformare in bosco tutta la Terra.
 
 ## Cosa cambia
-- Niente più soldi: ricerche e acquisti si pagano con gli stecchini in scorta. Quelli prodotti in tutto restano il punteggio.
-- Macchina, mercato e acacie si fermano. La vecchia Berta però continua a fare ogni secondo gli stecchini che faceva a fine Atto II, finché le foreste non ne fanno il doppio: allora la Rete la avvolge e la scheda Macchina sparisce.
-- Il diorama è il pianeta visto dall'orbita, che inverdisce.
+Da qui in poi non ci sono più soldi. Ricerche e acquisti si pagano con gli stecchini che hai in magazzino, mentre il totale degli stecchini prodotti resta il tuo punteggio. Le ricerche dell'atto precedente che costavano soldi e non hai comprato spariscono.
+
+La Macchina, il mercato e le acacie si fermano. La vecchia Berta però non smette di lavorare. Ogni secondo continua a fare gli stessi stecchini che faceva alla fine dell'Atto II, e li fa finché le foreste non ne producono il doppio di lei. A quel punto la Rete avvolge la vecchia macchina del nonno, la Berta smette di girare e la scheda Macchina sparisce.
+
+Il diorama adesso è la Terra vista dall'orbita, che inverdisce un po' alla volta. Toccarlo non produce più niente.
 
 ## Le foreste
-- **Lignificazione** apre la scheda Foresta con le prime foreste-fabbrica. Ogni foresta raccoglie biomassa (la materia viva della Terra) e la trasforma in stecchini.
-- **Quota piantata** (da 0 a 90%): quella parte della biomassa raccolta diventa foreste nuove invece di stecchini in scorta. Piantare oggi vuol dire produrre di più domani.
-- Le foreste hanno un massimo. Si allarga comprando **Radure**: a radure piene tutto va in magazzino.
-- **La Berta seminatrice** fa piantare alla vecchia Berta una foresta ogni 5 secondi, finché lavora. Se non la compri in tempo sparisce.
+La prima ricerca dell'atto è **Lignificazione**. Apre la scheda Foresta e pianta le prime 20 foreste-fabbrica. Ogni foresta raccoglie biomassa, cioè la materia viva della Terra, e la trasforma in stecchini e in un po' di segatura.
+
+La **quota piantata** decide cosa fare della biomassa raccolta. La parte che scegli, da niente fino al 90 per cento, diventa foreste nuove invece di stecchini in magazzino. All'inizio è al 50 per cento. Piantare tanto oggi vuol dire produrre molto di più domani, accumulare vuol dire potersi permettere subito ricerche e acquisti.
+
+Le foreste però hanno un massimo, che all'inizio è di 50.000. Quando lo raggiungi non se ne piantano più e tutta la biomassa raccolta diventa stecchini in magazzino. Per piantarne altre devi comprare le **Radure**, e ognuna raddoppia il massimo.
+
+Finché la vecchia Berta lavora puoi comprare anche la ricerca **La Berta seminatrice**. La Berta pianta una foresta ogni 5 secondi, fino al massimo. Se non la compri prima che la Berta entri nella Rete, la ricerca sparisce.
 
 ## Cura del bosco
-Con 60 foreste compare **Cura del bosco**, che apre tre acquisti in stecchini in concorrenza tra loro:
-- **Sciami di spore**: le foreste raccolgono più in fretta (+15% a livello).
-- **Chiome**: più stecchini da ogni tonnellata (+15% a livello).
-- **Radure**: il massimo delle foreste raddoppia.
+Quando hai 60 foreste compare la ricerca **Cura del bosco**. Apre tre acquisti che si pagano in stecchini e che sono in concorrenza tra loro, perché gli stecchini che spendi in uno non li hai per gli altri.
 
-## Specie e Silvani
-- **Querce**, poi **Sequoie** (da 50.000 foreste) e **Baobab** (da 200.000) sbloccano le specie arboree, comprate a livelli in stecchini. Querce: stecchini +5% a livello. Sequoie: foreste totali +2% a livello. Baobab: segatura +15% a livello.
-- **Silvani**: chi è andato nel bosco con la Quiete ora se ne prende cura. Si pagano in segatura, in concorrenza con la Rete, e ognuno rende le foreste più veloci del 2%.
+Gli **Sciami di spore** fanno raccogliere biomassa più in fretta, il 15 per cento in più a ogni livello. Le **Chiome** fanno uscire più stecchini da ogni tonnellata di biomassa, sempre il 15 per cento in più a ogni livello. Le **Radure** raddoppiano il massimo delle foreste.
+
+## Specie arboree e Silvani
+La ricerca **Querce** apre le specie arboree. Ogni specie si compra a livelli pagando in stecchini e ha un effetto suo. Le querce aumentano del 5 per cento gli stecchini prodotti a ogni livello e costano poco, quindi si comprano spesso. Le **Sequoie** si sbloccano con l'omonima ricerca quando hai 50.000 foreste e alzano del 2 per cento il massimo delle foreste a ogni livello. I **Baobab** si sbloccano con la loro ricerca a 200.000 foreste e aumentano del 15 per cento la segatura a ogni livello.
+
+La ricerca **Silvani** sblocca le persone che sono andate nel bosco con la Quiete e ora se ne prendono cura. I silvani si pagano in segatura e ognuno rende le foreste più veloci del 2 per cento. Visto che anche i nodi della Rete si pagano in segatura, devi scegliere tra foreste più veloci e Idee in più.
 
 ## Gli strati della Terra
-La barra "Terra trasformata" ha tre strati:
-1. **Terre emerse**, fino al 35%.
-2. **Oceani**, fino al 70%, con la ricerca **Mangrovie oceaniche**. Hanno il doppio della biomassa: la barra sale più piano.
-3. **Sottosuolo**, fino al 100%, con **Radici profonde**. Ha il quadruplo della biomassa.
+La barra "Terra trasformata" mostra quanta parte del pianeta è già diventata bosco ed è divisa in tre strati.
 
-Finito uno strato senza la ricerca successiva si ferma solo la Terra trasformata: le foreste continuano a produrre e a crescere fino al massimo.
+1. Le **terre emerse** arrivano fino al 35 per cento.
+2. Gli **oceani** arrivano fino al 70 per cento e si raggiungono con la ricerca **Mangrovie oceaniche**. Contengono il doppio della biomassa delle terre emerse, quindi la barra sale più piano.
+3. Il **sottosuolo** arriva fino al 100 per cento e si raggiunge con la ricerca **Radici profonde**. Contiene il quadruplo della biomassa delle terre emerse.
+
+Se finisci uno strato prima di avere la ricerca per quello successivo, si ferma solo la barra della Terra trasformata. Le foreste continuano a ricrescere sulle terre già coperte e a produrre stecchini e segatura come prima. Puoi anche piantarne di nuove fino al massimo.
 
 ## Le scelte
-| Evento | Quando | Scelte |
-|--------|--------|--------|
-| Le città | 50% della Terra | **Inglobale**: biomassa x1,3 · **Risparmiale**: Idee x1,5 per sempre |
-| Il fondo del mare | ricerca Mangrovie oceaniche | **Mangrovie fitte**: stecchini x1,5 · **Praterie di alghe**: biomassa x1,5 |
-| Sotto la crosta | ricerca Radici profonde | **Funghi giganti**: stecchini x1,5 · **Radici a fittone**: biomassa x1,5 |
+In questo atto arrivano tre eventi che ti chiedono di scegliere tra due strade. Ogni scelta vale per il resto della partita.
+
+| Evento | Quando arriva | Le due scelte |
+|--------|---------------|---------------|
+| Le città | Al 50 per cento della Terra | **Inglobale** moltiplica per 1,3 la biomassa raccolta. **Risparmiale** moltiplica per 1,5 le Idee per sempre. |
+| Il fondo del mare | Con la ricerca Mangrovie oceaniche | **Mangrovie fitte** moltiplica per 1,5 gli stecchini prodotti. **Praterie di alghe** moltiplica per 1,5 la biomassa raccolta. |
+| Sotto la crosta | Con la ricerca Radici profonde | **Funghi giganti** moltiplica per 1,5 gli stecchini prodotti. **Radici a fittone** moltiplica per 1,5 la biomassa raccolta. |
 
 ## Altre ricerche utili
-- **Suolo vivo**: biomassa raccolta x2.
-- **Humus** (5 livelli, solo Idee): fino a +160% di stecchini per tonnellata. Riempie bene l'attesa di inizio atto.
-- **Linfa**: stecchini per tonnellata x2.
-- **Mitosi lignea**: piantare una foresta costa la metà e il massimo delle foreste sale del 50%.
-- **Rete planetaria** (120 nodi): Idee al secondo x20 e totale Idee x50.
+**Suolo vivo** raddoppia la biomassa raccolta da ogni foresta. **Humus** è una serie di cinque livelli che si pagano solo con le Idee. Fa uscire più stecchini da ogni tonnellata e con tutti e cinque i livelli il guadagno arriva al 160 per cento in più. È perfetta per riempire l'attesa di inizio atto, quando gli stecchini scarseggiano ma le Idee abbondano. **Linfa** raddoppia gli stecchini per tonnellata. **Mitosi lignea** dimezza la biomassa che serve per piantare una foresta e alza del 50 per cento il massimo delle foreste. **Rete planetaria**, che compare quando hai 120 nodi, moltiplica per 20 le Idee al secondo e per 50 il totale Idee.
 
 ## Come finisce
-Con la Terra al 100% compare **Catapulta gravitazionale**: comprarla fa scattare "Vento solare" e porta all'[Atto IV](Atto-IV).
+Quando la Terra è trasformata al 100 per cento compare la ricerca **Catapulta gravitazionale**. Comprarla fa scattare l'evento "Vento solare" e ti porta all'[Atto IV](Atto-IV).
 
 ## Eventi
-| Evento | Quando |
-|--------|--------|
-| La Foresta | all'inizio dell'atto, spiega come si gioca |
-| Il nonno sapeva | 20% della Terra |
-| Le città | 50% della Terra |
-| Il bosco sepolto | 75% della Terra |
-| La Berta entra nella Rete | le foreste fanno il doppio della vecchia Berta |
-| Il materializzatore di idee | 10ª pagina del diario: da lì le Idee in eccesso diventano stecchini invece di Ispirazione |
+| Evento | Quando arriva |
+|--------|---------------|
+| La Foresta | All'inizio dell'atto, per spiegare come si gioca. |
+| Il nonno sapeva | Al 20 per cento della Terra. |
+| Le città | Al 50 per cento della Terra. |
+| Il bosco sepolto | Al 75 per cento della Terra. |
+| La Berta entra nella Rete | Quando le foreste producono il doppio della vecchia Berta. |
+| Il materializzatore di idee | Quando compri la decima pagina del diario. Da quel momento le Idee in più, quelle che arrivano quando sei già al totale, si trasformano in stecchini invece che in Ispirazione. |
 
 ## Consigli
-- All'inizio pianta molto: le foreste nuove sono la crescita di tutto l'atto.
-- Quando le foreste sono al massimo, scegli tra Radure (più foreste), Spore e Chiome (foreste migliori) guardando i costi.
-- Le Querce costano poco e si comprano spesso: sono l'acquisto giusto mentre aspetti il resto.
-- Nodi e Silvani si contendono la segatura: i Silvani accelerano le foreste, i nodi le Idee.
+All'inizio dell'atto conviene piantare tanto, perché le foreste nuove sono la crescita di tutto quello che viene dopo.
+
+Quando le foreste hanno raggiunto il massimo devi scegliere tra le Radure, che ti fanno piantare altre foreste, e Sciami di spore e Chiome, che rendono migliori quelle che hai. Guarda i prezzi e compra quello che costa meno rispetto a quello che rende.
+
+Le querce costano poco e si comprano spesso, quindi sono l'acquisto giusto mentre aspetti di poterti permettere il resto.
 
 </details>

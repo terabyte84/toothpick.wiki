@@ -6,36 +6,42 @@
 <summary><b>⚠️ Spoiler: the ending</b></summary>
 
 ## The Last Toothpick
-With the universe transformed nothing is left, except the Network. **The Last Toothpick** research leads to a choice:
+When the whole universe is transformed there's nothing left to transform, except the Network. **The Last Toothpick** research leads to the game's final choice.
 
 | Choice | What happens |
 |--------|--------------|
-| **Plant the last toothpick** | a new universe from scratch, with one more Ring |
-| **Let it grow** | the Eternal Forest: the game goes on forever |
+| **Plant the last toothpick** | You start over in a new universe, with one more Ring. |
+| **Let it grow** | You enter the Eternal Forest, where the game goes on forever. |
 
-At this point the game also reveals every hidden achievement you're missing.
+At this point the game also reveals every hidden achievement you haven't unlocked yet, so you know what's missing.
 
 ## New universes and Rings
-- Planting the last toothpick starts over from grandpa's workshop. Everything resets except the **Rings**, one for every completed universe.
-- Each Ring gives **production +50%** and **Ideas +25%** in every act, and Rings add up.
-- Grandpa's letter comes back the same, except for the P.S., which changes with every universe.
-- From the second universe on each one has a **character**, in rotation:
+Planting the last toothpick takes you back to grandpa's workshop and you start again from the first act. Everything resets except the **Rings**. You earn one for every completed universe, like the rings a tree adds to its trunk every year.
 
-| Character | Pro | Con |
-|-----------|-----|-----|
-| Humid | Ideas +50% | demand -20% |
-| Arid | power +50% | Ideas -20% |
-| Dense | toothpicks from biomass and celestial bodies x2 | exploration halved |
-| Young | seed replication +50% | demand -10% |
+Each Ring raises production by 50 percent and Ideas by 25 percent in every act. Rings add up. The second universe is therefore faster than the first, the third faster than the second and so on.
 
-Rings and character are shown in the Balance tab.
+Grandpa's letter comes back the same in every universe, except for the postscript, which changes each time and carries the story on.
+
+From the second universe on, each one also has a **character** that favors one thing and holds back another. The characters rotate in this order.
+
+| Character | What it favors | What it holds back |
+|-----------|----------------|--------------------|
+| Humid | 50 percent more Ideas | 20 percent less demand |
+| Arid | 50 percent more power | 20 percent fewer Ideas |
+| Dense | Twice the toothpicks from biomass and celestial bodies | Seed exploration at half speed |
+| Young | Seeds replicate 50 percent faster | 10 percent less demand |
+
+The Rings and the character of the current universe are summed up at the top of the Balance tab.
 
 ## The Eternal Forest
-- **Let it grow** opens the Woods tab: the forest grows without end.
-- **Growth** levels double production and are bought with toothpicks, each costing three times the previous one.
-- **Cosmic seasons** last 2 minutes and change the pace: Spring x1.5, Summer x2, Autumn x1, Winter x0.5.
-- Every power of 10 of toothpicks made brings a milestone.
-- Offline progress is back here.
-- Whenever you want you can still plant the last toothpick from the Woods tab (with two taps) and move on to a new universe.
+Choosing **Let it grow** opens the Woods tab and the forest grows without end. There are no more goals to reach, only toothpicks piling up.
+
+**Growth** levels double production with every level. They're bought with toothpicks and each one costs three times the previous one.
+
+**Cosmic seasons** last 2 minutes each and change the forest's pace. In spring production is one and a half times normal, in summer double, in autumn normal and in winter half.
+
+Every power of 10 of toothpicks made, that is every new zero, brings a milestone. Here the forest also grows while the app is closed, as in the first three acts.
+
+Whenever you want you can still plant the last toothpick from the Woods tab by tapping the button twice. That moves you to a new universe with one more Ring.
 
 </details>
