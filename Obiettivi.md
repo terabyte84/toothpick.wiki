@@ -2,7 +2,7 @@
 
 Gli obiettivi di Toothpick Inc. sono quelli di **Google Play Games**. Per vederli apri il menù del gioco e tocca Obiettivi nel riquadro Google Play Games, dopo aver fatto l'accesso. Il gioco conta i progressi anche se non hai fatto l'accesso e li manda a Google appena ti colleghi.
 
-In tutto sono 32. Quelli del primo atto e quelli che valgono per tutta la partita si vedono subito. Gli altri restano nascosti finché non li sblocchi, per non rovinarti la storia. Quando arrivi all'Ultimo Stecchino il gioco ti mostra tutti quelli nascosti che non hai ancora preso.
+In tutto sono 33. Quelli del primo atto e quelli che valgono per tutta la partita si vedono subito. Gli altri restano nascosti finché non li sblocchi, per non rovinarti la storia. Quando arrivi all'Ultimo Stecchino il gioco ti mostra tutti quelli nascosti che non hai ancora preso.
 
 ## Obiettivi visibili
 
@@ -19,8 +19,11 @@ In tutto sono 32. Quelli del primo atto e quelli che valgono per tutta la partit
 | Il diario del nonno | Leggi 12 pagine del diario. | 50 |
 | L'altra metà del quaderno | Leggi tutte le pagine del diario del nonno. | 50 |
 | Tutte le ricerche | Completa tutte le ricerche in una sola partita, senza lasciarne sparire nessuna. | 150 |
+| Tutti gli obiettivi | Sblocca tutti gli altri obiettivi. | 200 |
 
-Per **Tutte le ricerche** fai attenzione alle ricerche che spariscono alla fine dell'Atto II se non le hai comprate. L'elenco è nella pagina [Ricerche](Ricerche).
+Per **Tutte le ricerche** fai attenzione alle ricerche che spariscono se non le compri in tempo. Quali sono e quando spariscono è scritto nella pagina [Ricerche](Ricerche).
+
+**Tutti gli obiettivi** non chiede di prenderli in una sola partita. Il gioco ricorda quelli che hai già sbloccato anche quando cominci un universo nuovo o ricominci da capo, quindi valgono anche quelli presi nelle partite precedenti.
 
 ## Obiettivi nascosti
 

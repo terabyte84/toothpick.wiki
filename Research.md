@@ -10,7 +10,7 @@ In the tables the "When it appears" column lists the researches needed first and
 
 | Research | Branch | When it appears | What it does |
 |----------|--------|-----------------|--------------|
-| Water wheel | Mechanics | After 100 toothpicks made | The stream gives Berta 3 kW of free power forever, so the workshop runs by itself. The Machine tab opens. |
+| Water wheel | Mechanics | After 50 toothpicks made | The stream gives Berta 3 kW of free power forever, so the workshop runs by itself. The Machine tab opens. |
 | Steam pot | Materials | After the Water wheel | Peeling becomes 50 percent faster. |
 | Sharpened blades | Mechanics | After the Water wheel, with 150 toothpicks made | All stages become 30 percent faster. |
 | Technical office | Research | With 300 toothpicks sold | Unlocks Trust, which is spent on engineers to get Ideas every second or on archives to raise the Ideas total. |
@@ -70,7 +70,6 @@ The **diary page** is a research you can buy several times, paid with Inspiratio
 | Polishing snails | Biology | After the Gnawing beetles | Polishing becomes a snail colony. |
 | Wax bees | Biology | After the Polishing snails | Packing becomes a bee colony. |
 | Reinforced frame | Mechanics | After the Wax bees and the Hardened gears | The maximum levels per stage go from 45 to 60. |
-| Rooms beneath the cellar | Mechanics | After the Wax bees, the Hardened gears and the Riverside shed | The maximum stations per stage go from 150 to 300. |
 | Fast birch | Biology | After the Mycelial graft | Opens the Greenhouse tab with birch rows, which grow wood by themselves. |
 | Grafting | Biology | After the Fast birch, with 10 rows | Each row's wood is multiplied by 10. |
 | Cleft grafting | Biology | After Grafting, with 30 rows | Each row's wood is multiplied by 10 again. |
@@ -84,9 +83,9 @@ The **diary page** is a research you can buy several times, paid with Inspiratio
 | Seed-pick | Biology | After the Toothpick acacia, with 10 acacias | Part of the acacias' toothpicks is planted and grows new acacias. |
 | International mergers | Commerce | After Acquisitions and the Mycelial graft, with an Ideas total of 1,000 | Adds three global competitors to buy out. With them your market share can reach 100 percent. |
 | Wood Wide Web | Research | After the Seed-pick, with 30 nodes, 200 rows and 100 million toothpicks per second | Multiplies Ideas per second and the Ideas total by 5. Engineers become nodes. |
-| Spores of Quiet | Biology | After the Wood Wide Web, with 100 percent of the market, a trillion toothpicks per second, 250 rows and 200 acacias | Takes you to Act III. |
+| Spores of Quiet | Biology | After the Wood Wide Web and Bamboo, with 100 percent of the market, a trillion toothpicks per second, 75 bamboo groves and 200 acacias | Takes you to Act III. |
 
-From Act III some researches are no longer offered and, if you haven't bought them, they disappear. They are Forster's trick, Slogan, Jingle, the three grafts, Bamboo, Suggestion box, Night school, Thin bite and Straight grain.
+From Act III money no longer exists, so every research that costs money and that you haven't bought yet disappears. Slogan and Jingle, which are paid with Inspiration, disappear too. If you're going for the "All research" achievement you need to buy them all before the Quiet.
 
 </details>
 
@@ -99,6 +98,8 @@ From Act III some researches are no longer offered and, if you haven't bought th
 |----------|--------|-----------------|--------------|
 | Lignification | Biology | At the start of the act | Opens the Forest tab and plants the first factory-forests. |
 | Berta the Sower | Biology | After Lignification, while old Berta still works | Berta plants a forest every 5 seconds. |
+| Lathe at Full Turn | Biology | After Berta the Sower, with 50 forests, while old Berta still works | Berta plants a forest every 3 seconds. |
+| Three Furrows a Turn | Biology | After Lathe at Full Turn, while old Berta still works | Berta plants three forests every 3 seconds. |
 | Forest care | Biology | After Lignification, with 60 forests | Unlocks Spore swarms, Canopies and Clearings. |
 | Oaks | Biology | After Forest care | Unlocks tree species, starting with oaks. |
 | Sequoias | Biology | After Oaks, with 50,000 forests | Unlocks sequoias. |
@@ -108,10 +109,12 @@ From Act III some researches are no longer offered and, if you haven't bought th
 | Humus, in 5 levels | Biology | The first after Living soil, the others after the previous level, from 10 to 160 forests | Every ton gives more toothpicks, up to 160 percent more with all five levels. Paid only with Ideas. |
 | Planetary network | Research | After the Ocean mangroves, with 120 nodes | Ideas per second are multiplied by 20 and the Ideas total by 50. |
 | Sap | Biology | After Living soil, with 1,000 forests | Every ton gives twice the toothpicks. |
-| Wood mitosis | Biology | After Lignification, with 10 percent of the Earth | Planting a forest takes half the biomass and the maximum number of forests grows by 50 percent. |
-| Ocean mangroves | Biology | After Lignification, with 35 percent of the Earth | Forests reach the oceans and the Earth can be transformed up to 70 percent. |
+| Wood mitosis | Biology | After Lignification, with 10 percent of the Earth | The maximum number of forests grows by 50 percent, but new forests grow at half speed. |
+| Ocean mangroves | Biology | After Lignification, with 35 percent of the Earth (the card shows up, locked, from 30) | Forests reach the oceans and the Earth can be transformed up to 70 percent. |
 | Deep roots | Biology | After the Ocean mangroves, with 70 percent of the Earth | Forests reach the subsoil and the Earth can be transformed up to 100 percent. |
 | Gravitational Catapult | Cosmos | After Deep roots, with 100 percent of the Earth | Takes you to Act IV. |
+
+Berta the Sower, Lathe at Full Turn and Three Furrows a Turn put old Berta to work, so they can only be bought while she still works. When Berta joins the Network, the ones you haven't bought yet disappear.
 
 </details>
 
@@ -131,6 +134,7 @@ From Act III some researches are no longer offered and, if you haven't bought th
 | Comet bonsai | Cosmos | After Leaf sails, with 10,000 seeds | Seeds sprout on asteroids and comets too and the celestial bodies transformed double. |
 | Stellar network | Research | After Leaf sails, with a million seeds | Ideas per second and the Ideas total are multiplied by 50. |
 | Ablative bark | Cosmos | After the Bark gene, with 20 lost clashes | The effect of Bark doubles. |
+| Symbiosis | Cosmos | After Leaf sails, with 25 clashes won. If you choose to listen to the Bramble it appears right away | The Bramble you defeat turns into seeds. |
 | Stellar photosynthesis | Cosmos | After the Comet bonsai, with 0.5 percent of the universe | Seeds replicate twice as fast. |
 | The Last Toothpick | Cosmos | After Stellar photosynthesis, with the universe at 100 percent | Leads to the final choice. |
 

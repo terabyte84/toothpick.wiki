@@ -7,7 +7,7 @@ Le regole di base valgono per tutto il gioco e sono spiegate nella pagina [Come 
 ## Le tappe
 **A mano.** All'inizio non c'è nessuna fonte di energia. La Berta gira solo quando tocchi Intaglia, e con quello che vendi compri i tronchi per continuare.
 
-**La ruota idraulica.** Dopo i primi 100 stecchini compare la ricerca Ruota idraulica. Il torrente comincia a far girare la Berta e la bottega lavora da sola anche quando non tocchi niente. Si apre la scheda Macchina, dove potenzi le cinque fasi della lavorazione.
+**La ruota idraulica.** Dopo i primi 50 stecchini compare la ricerca Ruota idraulica. Il torrente comincia a far girare la Berta e la bottega lavora da sola anche quando non tocchi niente. Si apre la scheda Macchina, dove potenzi le cinque fasi della lavorazione.
 
 **Le prime Idee.** Quando hai venduto 300 stecchini compare la ricerca Ufficio tecnico. Da lì ogni traguardo di stecchini prodotti ti dà un punto di Fiducia, che spendi in ingegneri per avere Idee oppure in archivi per accumularne di più.
 

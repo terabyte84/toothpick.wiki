@@ -33,6 +33,8 @@ Dal secondo universo in poi ognuno ha anche un **carattere**, che favorisce una 
 
 Gli Anelli e il carattere dell'universo in corso sono riassunti in cima alla scheda Bilancio.
 
+La storia ormai la conosci, quindi dal secondo universo nel menù, nella scheda Opzioni sotto Aiuto, compare l'interruttore **Eventi della storia**. Se lo spegni le carte della storia non compaiono più e finiscono direttamente nell'Archivio, con tutti i loro effetti sul gioco. Restano invece i tutorial, che hanno il loro interruttore, le bancarotte, gli eventi in cui devi fare una scelta e quasi tutte le sorprese della pagina [Segreti](Segreti).
+
 ## Il Bosco Eterno
 Scegliendo **Lascialo crescere** si apre la scheda Bosco e il bosco cresce senza fine. Non ci sono più obiettivi da raggiungere, solo stecchini che aumentano.
 

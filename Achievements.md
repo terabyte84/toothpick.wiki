@@ -2,7 +2,7 @@
 
 Toothpick Inc.'s achievements are **Google Play Games** achievements. To see them open the game menu and tap Achievements in the Google Play Games box, after signing in. The game counts your progress even if you haven't signed in and sends it to Google as soon as you connect.
 
-There are 32 in all. Those of the first act and those for the whole game are visible right away. The others stay hidden until you unlock them, so they don't spoil the story. When you reach the Last Toothpick the game shows you every hidden one you haven't earned yet.
+There are 33 in all. Those of the first act and those for the whole game are visible right away. The others stay hidden until you unlock them, so they don't spoil the story. When you reach the Last Toothpick the game shows you every hidden one you haven't earned yet.
 
 ## Visible achievements
 
@@ -19,8 +19,11 @@ There are 32 in all. Those of the first act and those for the whole game are vis
 | Grandpa's diary | Read 12 pages of the diary. | 50 |
 | The other half of the notebook | Read every page of grandpa's diary. | 50 |
 | All research | Complete every research in a single playthrough, without letting any of it disappear. | 150 |
+| All achievements | Unlock every other achievement. | 200 |
 
-For **All research** watch out for the researches that disappear at the end of Act II if you haven't bought them. The list is on the [Research](Research) page.
+For **All research** watch out for the researches that disappear if you don't buy them in time. The [Research](Research) page explains which ones and when.
+
+**All achievements** doesn't ask you to earn them in a single playthrough. The game remembers the ones you've already unlocked even when you start a new universe or start over, so the ones from earlier playthroughs count too.
 
 ## Hidden achievements
 

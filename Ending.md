@@ -33,6 +33,8 @@ From the second universe on, each one also has a **character** that favors one t
 
 The Rings and the character of the current universe are summed up at the top of the Balance tab.
 
+By now you know the story, so from the second universe the menu shows a **Story events** switch in the Options tab, under Help. If you turn it off the story cards no longer appear and go straight into the Archive, with all their effects on the game. Tutorials, which have their own switch, bankruptcies, events where you have to make a choice and almost all the surprises on the [Secrets](Secrets) page still show up.
+
 ## The Eternal Forest
 Choosing **Let it grow** opens the Woods tab and the forest grows without end. There are no more goals to reach, only toothpicks piling up.
 

@@ -22,7 +22,7 @@ La **quota piantata** decide cosa fare della biomassa raccolta. La parte che sce
 
 Le foreste però hanno un massimo, che all'inizio è di 50.000. Quando lo raggiungi non se ne piantano più e tutta la biomassa raccolta diventa stecchini in magazzino. Per piantarne altre devi comprare le **Radure**, e ognuna raddoppia il massimo.
 
-Finché la vecchia Berta lavora puoi comprare anche la ricerca **La Berta seminatrice**. La Berta pianta una foresta ogni 5 secondi, fino al massimo. Se non la compri prima che la Berta entri nella Rete, la ricerca sparisce.
+Finché la vecchia Berta lavora puoi comprare anche la ricerca **La Berta seminatrice**. La Berta pianta una foresta ogni 5 secondi, fino al massimo. Con 50 foreste compare **Tornio a pieno giro**, che porta il ritmo a una foresta ogni 3 secondi, e dopo di lei **Tre solchi per giro**, che ne pianta tre alla volta. Se non le compri prima che la Berta entri nella Rete, le ricerche spariscono.
 
 ## Cura del bosco
 Quando hai 60 foreste compare la ricerca **Cura del bosco**. Apre tre acquisti che si pagano in stecchini e che sono in concorrenza tra loro, perché gli stecchini che spendi in uno non li hai per gli altri.
@@ -53,7 +53,7 @@ In questo atto arrivano tre eventi che ti chiedono di scegliere tra due strade. 
 | Sotto la crosta | Con la ricerca Radici profonde | **Funghi giganti** moltiplica per 1,5 gli stecchini prodotti. **Radici a fittone** moltiplica per 1,5 la biomassa raccolta. |
 
 ## Altre ricerche utili
-**Suolo vivo** raddoppia la biomassa raccolta da ogni foresta. **Humus** è una serie di cinque livelli che si pagano solo con le Idee. Fa uscire più stecchini da ogni tonnellata e con tutti e cinque i livelli il guadagno arriva al 160 per cento in più. È perfetta per riempire l'attesa di inizio atto, quando gli stecchini scarseggiano ma le Idee abbondano. **Linfa** raddoppia gli stecchini per tonnellata. **Mitosi lignea** dimezza la biomassa che serve per piantare una foresta e alza del 50 per cento il massimo delle foreste. **Rete planetaria**, che compare quando hai 120 nodi, moltiplica per 20 le Idee al secondo e per 50 il totale Idee.
+**Suolo vivo** raddoppia la biomassa raccolta da ogni foresta. **Humus** è una serie di cinque livelli che si pagano solo con le Idee. Fa uscire più stecchini da ogni tonnellata e con tutti e cinque i livelli il guadagno arriva al 160 per cento in più. È perfetta per riempire l'attesa di inizio atto, quando gli stecchini scarseggiano ma le Idee abbondano. **Linfa** raddoppia gli stecchini per tonnellata. **Mitosi lignea** alza del 50 per cento il massimo delle foreste, ma le foreste nuove nascono a metà velocità. **Rete planetaria**, che compare quando hai 120 nodi, moltiplica per 20 le Idee al secondo e per 50 il totale Idee.
 
 ## Come finisce
 Quando la Terra è trasformata al 100 per cento compare la ricerca **Catapulta gravitazionale**. Comprarla fa scattare l'evento "Vento solare" e ti porta all'[Atto IV](Atto-IV).

@@ -7,7 +7,7 @@ The basic rules apply to the whole game and are explained on the [How to play](H
 ## The steps
 **By hand.** At first there's no power source. Berta only turns when you tap Carve, and with what you sell you buy logs to keep going.
 
-**The water wheel.** After your first 100 toothpicks the Water wheel research appears. The stream starts turning Berta and the workshop runs by itself even when you're not touching anything. The Machine tab opens, where you upgrade the five stages of production.
+**The water wheel.** After your first 50 toothpicks the Water wheel research appears. The stream starts turning Berta and the workshop runs by itself even when you're not touching anything. The Machine tab opens, where you upgrade the five stages of production.
 
 **The first Ideas.** Once you've sold 300 toothpicks the Technical office research appears. From then on every milestone of toothpicks made gives you a Trust point, which you spend on engineers to get Ideas or on archives to store more of them.
 

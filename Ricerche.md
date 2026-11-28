@@ -10,7 +10,7 @@ Nelle tabelle la colonna "Quando compare" indica le ricerche che servono prima e
 
 | Ricerca | Ramo | Quando compare | Cosa fa |
 |---------|------|----------------|---------|
-| Ruota idraulica | Meccanica | Dopo 100 stecchini prodotti | Il torrente dà alla Berta 3 kW di energia gratis per sempre, così la bottega lavora da sola. Si apre la scheda Macchina. |
+| Ruota idraulica | Meccanica | Dopo 50 stecchini prodotti | Il torrente dà alla Berta 3 kW di energia gratis per sempre, così la bottega lavora da sola. Si apre la scheda Macchina. |
 | Pentola a vapore | Materiali | Dopo la Ruota idraulica | La Sfogliatura diventa più veloce del 50 per cento. |
 | Lame affilate | Meccanica | Dopo la Ruota idraulica, con 150 stecchini prodotti | Tutte le fasi diventano più veloci del 30 per cento. |
 | Ufficio tecnico | Ricerca | Con 300 stecchini venduti | Sblocca la Fiducia, che si spende in ingegneri per avere Idee ogni secondo o in archivi per alzare il totale Idee. |
@@ -70,7 +70,6 @@ La **pagina del diario** è una ricerca che si può comprare più volte e che si
 | Lumache lucidanti | Biologia | Dopo i Coleotteri rosicchiatori | La Levigatura diventa una colonia di lumache. |
 | Api cerarie | Biologia | Dopo le Lumache lucidanti | La Confezione diventa una colonia di api. |
 | Telaio rinforzato | Meccanica | Dopo le Api cerarie e gli Ingranaggi temprati | Il massimo dei livelli di ogni fase passa da 45 a 60. |
-| Stanze sotto la cantina | Meccanica | Dopo le Api cerarie, gli Ingranaggi temprati e il Capannone sul torrente | Il massimo delle postazioni di ogni fase passa da 150 a 300. |
 | Betulla rapida | Biologia | Dopo l'Innesto micelico | Apre la scheda Serra con i filari di betulle, che fanno crescere il legno da soli. |
 | Innesti | Biologia | Dopo la Betulla rapida, con 10 filari | Il legno di ogni filare si moltiplica per 10. |
 | Innesto a spacco | Biologia | Dopo gli Innesti, con 30 filari | Il legno di ogni filare si moltiplica ancora per 10. |
@@ -84,9 +83,9 @@ La **pagina del diario** è una ricerca che si può comprare più volte e che si
 | Stecchino-seme | Biologia | Dopo l'Acacia stecchinifera, con 10 acacie | Una parte degli stecchini delle acacie si pianta e fa nascere acacie nuove. |
 | Fusioni internazionali | Commercio | Dopo le Acquisizioni e l'Innesto micelico, con un totale Idee di 1.000 | Aggiunge tre concorrenti globali da comprare. Con loro la quota di mercato può arrivare al 100 per cento. |
 | Wood Wide Web | Ricerca | Dopo lo Stecchino-seme, con 30 nodi, 200 filari e 100 milioni di stecchini al secondo | Moltiplica per 5 le Idee al secondo e il totale Idee. Gli ingegneri diventano nodi. |
-| Spore della Quiete | Biologia | Dopo il Wood Wide Web, con il 100 per cento del mercato, mille miliardi di stecchini al secondo, 250 filari e 200 acacie | Ti porta all'Atto III. |
+| Spore della Quiete | Biologia | Dopo il Wood Wide Web e il Bambù, con il 100 per cento del mercato, mille miliardi di stecchini al secondo, 75 canneti di bambù e 200 acacie | Ti porta all'Atto III. |
 
-Dall'Atto III alcune ricerche non vengono più proposte e, se non le hai comprate, spariscono. Sono Il trucco di Forster, Slogan, Jingle, i tre innesti, Bambù, Cassetta delle idee, Scuola serale, Morso sottile e Fibra dritta.
+Dall'Atto III i soldi non esistono più, quindi le ricerche che costano soldi e che non hai ancora comprato spariscono. Spariscono anche Slogan e Jingle, che si pagano con l'Ispirazione. Se punti all'obiettivo "Tutte le ricerche" devi comprarle tutte prima della Quiete.
 
 </details>
 
@@ -99,6 +98,8 @@ Dall'Atto III alcune ricerche non vengono più proposte e, se non le hai comprat
 |---------|------|----------------|---------|
 | Lignificazione | Biologia | All'inizio dell'atto | Apre la scheda Foresta e pianta le prime foreste-fabbrica. |
 | La Berta seminatrice | Biologia | Dopo la Lignificazione, finché la vecchia Berta lavora | La Berta pianta una foresta ogni 5 secondi. |
+| Tornio a pieno giro | Biologia | Dopo La Berta seminatrice, con 50 foreste, finché la vecchia Berta lavora | La Berta pianta una foresta ogni 3 secondi. |
+| Tre solchi per giro | Biologia | Dopo Tornio a pieno giro, finché la vecchia Berta lavora | La Berta pianta tre foreste ogni 3 secondi. |
 | Cura del bosco | Biologia | Dopo la Lignificazione, con 60 foreste | Sblocca Sciami di spore, Chiome e Radure. |
 | Querce | Biologia | Dopo la Cura del bosco | Sblocca le specie arboree, a cominciare dalle querce. |
 | Sequoie | Biologia | Dopo le Querce, con 50.000 foreste | Sblocca le sequoie. |
@@ -108,10 +109,12 @@ Dall'Atto III alcune ricerche non vengono più proposte e, se non le hai comprat
 | Humus, in 5 livelli | Biologia | Il primo dopo il Suolo vivo, gli altri dopo il livello precedente, da 10 a 160 foreste | Ogni tonnellata dà più stecchini, fino al 160 per cento in più con tutti e cinque i livelli. Si paga solo con le Idee. |
 | Rete planetaria | Ricerca | Dopo le Mangrovie oceaniche, con 120 nodi | Le Idee al secondo si moltiplicano per 20 e il totale Idee per 50. |
 | Linfa | Biologia | Dopo il Suolo vivo, con 1.000 foreste | Ogni tonnellata dà il doppio degli stecchini. |
-| Mitosi lignea | Biologia | Dopo la Lignificazione, con il 10 per cento della Terra | Piantare una foresta richiede metà della biomassa e il massimo delle foreste cresce del 50 per cento. |
-| Mangrovie oceaniche | Biologia | Dopo la Lignificazione, con il 35 per cento della Terra | Le foreste arrivano negli oceani e la Terra si può trasformare fino al 70 per cento. |
+| Mitosi lignea | Biologia | Dopo la Lignificazione, con il 10 per cento della Terra | Il massimo delle foreste cresce del 50 per cento, ma le foreste nuove nascono a metà velocità. |
+| Mangrovie oceaniche | Biologia | Dopo la Lignificazione, con il 35 per cento della Terra (la carta compare, bloccata, dal 30) | Le foreste arrivano negli oceani e la Terra si può trasformare fino al 70 per cento. |
 | Radici profonde | Biologia | Dopo le Mangrovie oceaniche, con il 70 per cento della Terra | Le foreste arrivano nel sottosuolo e la Terra si può trasformare fino al 100 per cento. |
 | Catapulta gravitazionale | Cosmo | Dopo le Radici profonde, con il 100 per cento della Terra | Ti porta all'Atto IV. |
+
+La Berta seminatrice, Tornio a pieno giro e Tre solchi per giro fanno lavorare la vecchia Berta, quindi si possono comprare solo finché lavora. Quando la Berta entra nella Rete, quelle che non hai ancora comprato spariscono.
 
 </details>
 
@@ -131,6 +134,7 @@ Dall'Atto III alcune ricerche non vengono più proposte e, se non le hai comprat
 | Bonsai di cometa | Cosmo | Dopo le Vele di foglia, con 10.000 semi | I semi germogliano anche su asteroidi e comete e i corpi celesti trasformati raddoppiano. |
 | Rete stellare | Ricerca | Dopo le Vele di foglia, con un milione di semi | Le Idee al secondo e il totale Idee si moltiplicano per 50. |
 | Corteccia ablativa | Cosmo | Dopo il Gene della Corteccia, con 20 scontri persi | L'effetto della Corteccia raddoppia. |
+| Simbiosi | Cosmo | Dopo le Vele di foglia, con 25 scontri vinti. Se al Rovo scegli di dare ascolto compare subito | Il Rovo che sconfiggi diventa seme. |
 | Fotosintesi stellare | Cosmo | Dopo il Bonsai di cometa, con lo 0,5 per cento dell'universo | I semi si replicano al doppio della velocità. |
 | L'Ultimo Stecchino | Cosmo | Dopo la Fotosintesi stellare, con l'universo al 100 per cento | Porta alla scelta finale. |
 

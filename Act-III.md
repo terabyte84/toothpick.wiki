@@ -22,7 +22,7 @@ The **planted share** decides what to do with the harvested biomass. The part yo
 
 Forests do have a maximum, which starts at 50,000. When you reach it no more are planted and all harvested biomass becomes toothpicks in stock. To plant more you have to buy **Clearings**, and each one doubles the maximum.
 
-While old Berta is still working you can also buy the **Berta the Sower** research. Berta plants a forest every 5 seconds, up to the maximum. If you don't buy it before Berta joins the Network, the research disappears.
+While old Berta is still working you can also buy the **Berta the Sower** research. Berta plants a forest every 5 seconds, up to the maximum. With 50 forests **Lathe at Full Turn** appears, which speeds her up to one forest every 3 seconds, and after it **Three Furrows a Turn**, which plants three at a time. If you don't buy them before Berta joins the Network, the researches disappear.
 
 ## Forest care
 When you have 60 forests the **Forest care** research appears. It opens three purchases paid in toothpicks that compete with each other, since the toothpicks you spend on one aren't there for the others.
@@ -53,7 +53,7 @@ Three events in this act ask you to choose between two paths. Each choice lasts 
 | Under the crust | With the Deep roots research | **Giant fungi** multiplies the toothpicks made by 1.5. **Taproots** multiplies harvested biomass by 1.5. |
 
 ## Other useful research
-**Living soil** doubles the biomass each forest harvests. **Humus** is a series of five levels paid only with Ideas. It gets more toothpicks out of every ton, and with all five levels the gain reaches 160 percent more. It's perfect for filling the wait at the start of the act, when toothpicks are scarce but Ideas are plentiful. **Sap** doubles toothpicks per ton. **Wood mitosis** halves the biomass needed to plant a forest and raises the maximum number of forests by 50 percent. **Planetary network**, which appears once you have 120 nodes, multiplies Ideas per second by 20 and the Ideas total by 50.
+**Living soil** doubles the biomass each forest harvests. **Humus** is a series of five levels paid only with Ideas. It gets more toothpicks out of every ton, and with all five levels the gain reaches 160 percent more. It's perfect for filling the wait at the start of the act, when toothpicks are scarce but Ideas are plentiful. **Sap** doubles toothpicks per ton. **Wood mitosis** raises the maximum number of forests by 50 percent, but new forests grow at half speed. **Planetary network**, which appears once you have 120 nodes, multiplies Ideas per second by 20 and the Ideas total by 50.
 
 ## How it ends
 When the Earth is 100 percent transformed the **Gravitational Catapult** research appears. Buying it triggers the "Solar wind" event and takes you to [Act IV](Act-IV).

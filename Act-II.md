@@ -37,12 +37,12 @@ With the **Seed-pick** research, which appears once you have 10 acacias, part of
 ## The world market
 The **International mergers** research adds three global giants to buy at the bottom of the Factory tab, Kiyoshi, Palillos and Global Picks. Buying them all brings your market share to 100 percent and triggers the "Monopoly" event.
 
-Other researches raise the limits of the previous act. **Global brand** raises the maximum ad campaigns from 25 to 50. **Hardened gears** raises the maximum levels per stage from 30 to 45 and **Reinforced frame** from 45 to 60. **Riverside shed** raises the maximum stations per stage from 80 to 150 and **Rooms beneath the cellar** from 150 to 300. **Suggestion box** and **Night school** each double your Ideas per second.
+Other researches raise the limits of the previous act. **Global brand** raises the maximum ad campaigns from 25 to 50. **Hardened gears** raises the maximum levels per stage from 30 to 45 and **Reinforced frame** from 45 to 60. **Riverside shed** raises the maximum stations per stage from 80 to 150. **Suggestion box** and **Night school** each double your Ideas per second.
 
 ## How it ends
 The **Wood Wide Web** research appears when you have 30 nodes, 200 rows and make 100 million toothpicks per second. It multiplies both Ideas per second and the Ideas total by 5.
 
-When you then have 100 percent of the market, make a trillion toothpicks per second and have 250 rows and 200 acacias, the **Spores of Quiet** research appears. Buying it triggers "The Quiet" event and takes you to [Act III](Act-III).
+When you then have 100 percent of the market, make a trillion toothpicks per second and have 75 bamboo groves and 200 acacias, the **Spores of Quiet** research appears. Buying it triggers "The Quiet" event and takes you to [Act III](Act-III).
 
 ## Events
 | Event | When it arrives |
@@ -64,6 +64,6 @@ Rows keep getting pricier and on their own can't keep up with the Machine. Get t
 
 The Seed-pick pays off most at the start, when acacias are few and the land is still free.
 
-Some researches disappear at the end of the act if you haven't bought them. They are the grafts, Thin bite, Straight grain, Bamboo, Suggestion box and Night school, together with Forster's trick, Slogan and Jingle from Act I. If you're going for the "All research" achievement you need to get them all before the Quiet.
+From Act III money no longer exists, so at the end of this act every research that costs money and that you haven't bought yet disappears. Slogan and Jingle, which are paid with Inspiration, disappear too. If you're going for the "All research" achievement you need to get them all before the Quiet.
 
 </details>

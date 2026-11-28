@@ -37,12 +37,12 @@ Con la ricerca **Stecchino-seme**, che compare quando hai 10 acacie, una parte d
 ## Il mercato mondiale
 La ricerca **Fusioni internazionali** aggiunge in fondo alla scheda Fabbrica tre colossi globali da comprare, Kiyoshi, Palillos e Global Picks. Comprandoli tutti la quota di mercato arriva al 100 per cento e scatta l'evento "Monopolio".
 
-Altre ricerche alzano i limiti dell'atto precedente. **Marchio mondiale** porta il massimo delle campagne pubblicitarie da 25 a 50. **Ingranaggi temprati** porta il massimo dei livelli di ogni fase da 30 a 45 e **Telaio rinforzato** da 45 a 60. **Capannone sul torrente** porta il massimo delle postazioni di ogni fase da 80 a 150 e **Stanze sotto la cantina** da 150 a 300. **Cassetta delle idee** e **Scuola serale** raddoppiano ciascuna le Idee al secondo.
+Altre ricerche alzano i limiti dell'atto precedente. **Marchio mondiale** porta il massimo delle campagne pubblicitarie da 25 a 50. **Ingranaggi temprati** porta il massimo dei livelli di ogni fase da 30 a 45 e **Telaio rinforzato** da 45 a 60. **Capannone sul torrente** porta il massimo delle postazioni di ogni fase da 80 a 150. **Cassetta delle idee** e **Scuola serale** raddoppiano ciascuna le Idee al secondo.
 
 ## Come finisce
 La ricerca **Wood Wide Web** compare quando hai 30 nodi, 200 filari e produci 100 milioni di stecchini al secondo. Moltiplica per 5 sia le Idee al secondo sia il totale Idee.
 
-Quando poi hai il 100 per cento del mercato, produci mille miliardi di stecchini al secondo e hai 250 filari e 200 acacie, compare la ricerca **Spore della Quiete**. Comprarla fa scattare l'evento "La Quiete" e ti porta all'[Atto III](Atto-III).
+Quando poi hai il 100 per cento del mercato, produci mille miliardi di stecchini al secondo e hai 75 canneti di bambù e 200 acacie, compare la ricerca **Spore della Quiete**. Comprarla fa scattare l'evento "La Quiete" e ti porta all'[Atto III](Atto-III).
 
 ## Eventi
 | Evento | Quando arriva |
@@ -64,6 +64,6 @@ I filari costano sempre di più e da soli non tengono il passo della Macchina. C
 
 Lo Stecchino-seme rende di più all'inizio, quando le acacie sono poche e il terreno è ancora libero.
 
-Alcune ricerche spariscono alla fine dell'atto se non le hai comprate. Sono gli innesti, Morso sottile, Fibra dritta, Bambù, Cassetta delle idee e Scuola serale, insieme a Il trucco di Forster, Slogan e Jingle dell'Atto I. Se punti all'obiettivo "Tutte le ricerche" devi prenderle tutte prima della Quiete.
+Dall'Atto III i soldi non esistono più, quindi alla fine di questo atto le ricerche che costano soldi e che non hai ancora comprato spariscono. Spariscono anche Slogan e Jingle, che si pagano con l'Ispirazione. Se punti all'obiettivo "Tutte le ricerche" devi prenderle tutte prima della Quiete.
 
 </details>
