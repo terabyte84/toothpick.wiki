@@ -12,7 +12,14 @@ Qui trovi come si gioca, cosa fa ogni ricerca, come si sbloccano gli obiettivi e
 - [Obiettivi](Obiettivi)
 - [Segreti](Segreti)
 
-[Scarica Toothpick Inc. da Google Play](https://play.google.com/store/apps/details?id=com.terabyte.android.toothpick)
+## Dove si gioca
+
+| Dove | Cosa trovi |
+|------|------------|
+| [Google Play](https://play.google.com/store/apps/details?id=com.terabyte.android.toothpick) | Il gioco completo per Android, gratis, senza pubblicità né acquisti. |
+| [itch.io](https://terabyte84.itch.io/toothpick-inc) | La demo gratuita da giocare nel browser, con il primo atto e metà del secondo, in italiano, inglese, spagnolo e portoghese. Sulla stessa pagina si compra il gioco completo da scaricare per Windows e Linux. |
+
+Ogni versione ha il suo salvataggio. La demo salva nel browser, quindi i progressi non passano al telefono né al gioco scaricato.
 
 ---
 
@@ -30,4 +37,11 @@ Here you'll find how to play, what every research does, how to unlock the achiev
 - [Achievements](Achievements)
 - [Secrets](Secrets)
 
-[Get Toothpick Inc. on Google Play](https://play.google.com/store/apps/details?id=com.terabyte.android.toothpick)
+## Where to play
+
+| Where | What you get |
+|-------|--------------|
+| [Google Play](https://play.google.com/store/apps/details?id=com.terabyte.android.toothpick) | The full game for Android, free, with no ads and no purchases. |
+| [itch.io](https://terabyte84.itch.io/toothpick-inc) | The free demo to play in your browser, with the first act and half of the second, in English, Italian, Spanish and Portuguese. On the same page you can buy the full game to download for Windows and Linux. |
+
+Each version has its own save. The demo saves in your browser, so its progress doesn't carry over to the phone or to the downloaded game.

@@ -5,6 +5,8 @@ Il nonno Ottavio ti ha lasciato la sua bottega di stecchini insieme alla Vecchia
 ## La schermata
 In alto c'è il diorama, il disegno animato della bottega. Cambia a ogni acquisto e ti mostra a colpo d'occhio come sta crescendo l'attività. Sopra il diorama leggi quanti soldi hai, quanti stecchini hai prodotto in tutto dall'inizio della partita e quanti ne stai producendo al secondo. Il pulsante ☰ in alto a destra apre il menù.
 
+Sul computer, quando la finestra è più larga che alta, la schermata si divide in due o tre colonne. Il diorama resta in cima alla prima e i riquadri della scheda aperta si distribuiscono nelle altre, così vedi più cose insieme senza scorrere. In questo caso il menù non è più il pulsante ☰ ma l'ultima voce della barra delle schede, in basso a destra.
+
 In basso ci sono le schede. Nel primo atto sono cinque. La **Bottega** raccoglie produzione, vendita e acquisto dei tronchi. Quando l'attività cresce cambia nome e diventa **Fabbrica**. La **Macchina** si apre con la ricerca Ruota idraulica e serve a potenziare la Berta. Le **Ricerche** contengono tutto quello che puoi scoprire. Il **Bilancio** mostra quanto entra e quanto esce di ogni risorsa e l'**Archivio** conserva il diario del nonno, gli eventi e le statistiche. Negli atti successivi arrivano altre schede.
 
 Quando sulla scheda Ricerche compare un numero rosso, ti dice quante ricerche puoi comprare in quel momento. Un pallino senza numero segnala invece che in quella scheda è comparso qualcosa di nuovo da guardare.

@@ -1,1 +1,1 @@
-[Toothpick Inc. su Google Play / on Google Play](https://play.google.com/store/apps/details?id=com.terabyte.android.toothpick) · ⚠️ Spoiler nascosti, si aprono col clic / Spoilers are hidden, click to open
+[Dove si gioca](Home#dove-si-gioca) / [Where to play](Home#where-to-play) · ⚠️ Spoiler nascosti, si aprono col clic / Spoilers are hidden, click to open

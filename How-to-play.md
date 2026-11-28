@@ -5,6 +5,8 @@ Grandpa Ottavio left you his toothpick workshop together with Old Berta, a hand-
 ## The screen
 At the top is the diorama, the animated drawing of the workshop. It changes with every purchase and shows at a glance how the business is growing. Above the diorama you can read how much money you have, how many toothpicks you've made since the start of the game and how many you're making per second. The ☰ button in the top right opens the menu.
 
+On a computer, when the window is wider than it is tall, the screen splits into two or three columns. The diorama stays at the top of the first one and the boxes of the open tab spread over the others, so you see more at once without scrolling. In this case the menu is no longer the ☰ button but the last item of the tab bar, in the bottom right.
+
 At the bottom are the tabs. In the first act there are five. The **Workshop** holds production, sales and log buying. When the business grows it changes its name to **Factory**. The **Machine** opens with the Water wheel research and is where you upgrade Berta. **Research** holds everything you can discover. **Balance** shows how much of every resource comes in and goes out, and the **Archive** keeps grandpa's diary, the events and the statistics. More tabs arrive in later acts.
 
 When a red number shows up on the Research tab, it tells you how many researches you can buy right now. A dot without a number means something new has appeared in that tab.
