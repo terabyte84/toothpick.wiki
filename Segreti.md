@@ -60,9 +60,9 @@ A **Natale**, dall'8 dicembre al 6 gennaio, sul davanzale della bottega compare 
 
 La **domenica delle Palme** passa una colomba con uno stecchino nel becco.
 
-A **Pasqua** e a **Pasquetta** cade nel diorama un uovo colorato.
+Nella **settimana di Pasqua**, dal lunedì dopo le Palme fino a Pasquetta, nel diorama compare ogni tanto un uovo colorato, sempre con colori diversi, e resta lì per 5 secondi.
 
-Slitta, colomba e uovo si possono toccare. Ognuno ti regala un po' di stecchini.
+Slitta, colomba e uovo arrivano ogni 5-10 minuti, solo mentre giochi senza carte, menù o animazioni aperti, e passano in pochi secondi. Se riesci a toccarli in tempo ti regalano stecchini, che vanno dritti in magazzino. Quanti sono lo decide il caso e possono arrivare fino al 70 per cento di quelli che hai già in magazzino.
 
 </details>
 

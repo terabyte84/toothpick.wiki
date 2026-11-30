@@ -60,9 +60,9 @@ At **Christmas**, from December 8 to January 6, a little tree made of toothpicks
 
 On **Palm Sunday** a dove flies by with a toothpick in its beak.
 
-At **Easter** and on **Easter Monday** a colorful egg drops into the diorama.
+During **Easter week**, from the Monday after Palm Sunday to Easter Monday, a colorful egg shows up in the diorama every now and then, always with different colors, and stays there for 5 seconds.
 
-The sleigh, the dove and the egg can be tapped. Each one gives you some toothpicks.
+The sleigh, the dove and the egg come by every 5 to 10 minutes, only while you're playing with no cards, menu or animations open, and they're gone in a few seconds. If you tap them in time they give you toothpicks, which go straight into storage. How many is up to chance and can be up to 70 percent of what you already have in storage.
 
 </details>
 
