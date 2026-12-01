@@ -10,23 +10,9 @@ In the first act, with the music on, tap Berta in the diorama. Every tap plays a
 </details>
 
 <details>
-<summary><b>⚠️ Spoiler: a rumor from America</b></summary>
-
-When you make your first million toothpicks, in the first act, a rumor arrives about an American guy who made a fortune with paperclips. Nobody has heard from him since.
-
-</details>
-
-<details>
 <summary><b>⚠️ Spoiler: the one-of-a-kind toothpick</b></summary>
 
 The maximum selling price is 5 euros. Try pressing the + button again when you're already at the maximum. The price jumps to 100 euros and nobody buys anything anymore. If you wait a few seconds an elegant gentleman shows up with a special commission. After him the price can never go above 5 euros again.
-
-</details>
-
-<details>
-<summary><b>⚠️ Spoiler: Mario & Sons</b></summary>
-
-Buy out the competitor Mario & Sons and find out what you've let into your house.
 
 </details>
 
@@ -41,15 +27,6 @@ Tap a big acacia in the Act II diorama. Mind the thorns.
 <summary><b>⚠️ Spoiler: the Moon of Act III</b></summary>
 
 In Act III tap the Moon ten times. Sooner or later it's her turn too.
-
-</details>
-
-<details>
-<summary><b>⚠️ Spoiler: the desk and the iron world of Act IV</b></summary>
-
-As soon as the seeds have transformed ten celestial bodies, "The desk" event arrives with a list of things to fix.
-
-When a quarter of the universe is transformed, the seeds find a world someone else has already transformed. Only they turned it into paperclips.
 
 </details>
 
@@ -74,12 +51,5 @@ In Acts I and II you might end up with no wood, no toothpicks to sell, not enoug
 1. The first time **Bankrupt... almost.** arrives. Three polite knocks come from under the floor and a log appears on the cellar stairs. The hidden achievement of the same name unlocks.
 2. The second time **Bankrupt... again.** arrives. The three knocks are almost angry and the log comes with a note.
 3. The third time **Final bankruptcy.** arrives. The workshop collapses and you start over. The hidden achievement of the same name unlocks.
-
-</details>
-
-<details>
-<summary><b>⚠️ Spoiler: the end of the first universe</b></summary>
-
-At the end of the first universe, whatever you choose at the Last Toothpick, a handwritten letter arrives. You can read it again at the bottom of the diary in the Archive.
 
 </details>
