@@ -9,7 +9,9 @@ On a computer, when the window is wider than it is tall, the screen splits into 
 
 At the bottom are the tabs. In the first act there are five. The **Workshop** holds production, sales and log buying. When the business grows it changes its name to **Factory**. The **Machine** opens with the Water wheel research and is where you upgrade Berta. **Research** holds everything you can discover. **Balance** shows how much of every resource comes in and goes out, and the **Archive** keeps grandpa's diary, the events and the statistics. More tabs arrive in later acts.
 
-When a red number shows up on the Research tab, it tells you how many researches you can buy right now. A dot without a number means something new has appeared in that tab.
+Two kinds of signal can show up on the tabs. The red number appears on only two of them. On **Research** it tells you how many researches you can buy right now with what you have, diary pages included. Researches that show up locked, waiting for a requirement, don't count. On the **Archive** it tells you how many diary pages you've bought and haven't read yet. When you open the Archive the number moves to the Diary section button and disappears as soon as you open it.
+
+The dot without a number can appear on any tab and means there's something new there you haven't seen yet. It lights up when a tab unlocks, when a new box appears inside a tab and when a new card arrives, for example a research or an event. It doesn't light up when an upgrade becomes affordable. It disappears as soon as you open the tab. On Research and Archive, if there's also a number, you see the number.
 
 Next to the box titles you'll find a small (i). Tapping it opens an explanation of that box. When you no longer need them you can turn them off from the menu. Purchase buttons can also be held down, and the purchase repeats until you lift your finger.
 

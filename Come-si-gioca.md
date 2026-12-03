@@ -9,7 +9,9 @@ Sul computer, quando la finestra è più larga che alta, la schermata si divide 
 
 In basso ci sono le schede. Nel primo atto sono cinque. La **Bottega** raccoglie produzione, vendita e acquisto dei tronchi. Quando l'attività cresce cambia nome e diventa **Fabbrica**. La **Macchina** si apre con la ricerca Ruota idraulica e serve a potenziare la Berta. Le **Ricerche** contengono tutto quello che puoi scoprire. Il **Bilancio** mostra quanto entra e quanto esce di ogni risorsa e l'**Archivio** conserva il diario del nonno, gli eventi e le statistiche. Negli atti successivi arrivano altre schede.
 
-Quando sulla scheda Ricerche compare un numero rosso, ti dice quante ricerche puoi comprare in quel momento. Un pallino senza numero segnala invece che in quella scheda è comparso qualcosa di nuovo da guardare.
+Sulle schede possono comparire due segnali. Il numero rosso c'è solo su due schede. Su **Ricerche** dice quante ricerche puoi comprare subito con quello che hai, pagine del diario comprese. Le ricerche che compaiono bloccate, in attesa di un requisito, non contano. Sull'**Archivio** dice quante pagine del diario hai comprato senza averle ancora lette. Quando apri l'Archivio il numero passa sul pulsante della sezione Diario e sparisce appena la apri.
+
+Il pallino senza numero può comparire su qualunque scheda e vuol dire che lì c'è qualcosa di nuovo che non hai ancora visto. Si accende quando una scheda si sblocca, quando dentro una scheda compare un riquadro nuovo e quando arriva una card nuova, per esempio una ricerca o un evento. Non si accende invece quando un potenziamento diventa comprabile. Sparisce appena apri la scheda. Su Ricerche e Archivio, se c'è anche un numero, si vede il numero.
 
 Accanto ai titoli dei riquadri trovi una piccola (i). Toccandola si apre una spiegazione di quel riquadro. Se non ti servono più, puoi spegnerle dal menù. I pulsanti di acquisto si possono anche tenere premuti e l'acquisto si ripete da solo finché non alzi il dito.
 
