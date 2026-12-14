@@ -21,7 +21,7 @@ Five biology researches replace the machines with trained animals. **Trained bea
 A stage turned into a colony works twice as fast and no longer uses power. Instead of stations you buy individuals of the species, always in pairs. When all five stages are colonies the "Berta breathes" event arrives. The workshop no longer needs electricity, the power grid contract is cancelled and from then on power costs nothing.
 
 ## The Greenhouse
-The **Fast birch** research opens the Greenhouse tab, where wood is grown instead of bought. Every **birch row** grows 25 logs per second and costs a bit more than the previous one. The bar at the top of the tab shows how much of the wood used by the Machine comes from the Greenhouse. The rest is still bought at the market.
+The **Fast birch** research opens the Greenhouse tab, where wood is grown instead of bought. Every **birch row** grows 25 logs per second and costs a bit more than the previous one. The bar at the top of the tab shows how much of the wood used by the Machine comes from the Greenhouse. The rest is still bought at the market. Grown wood goes into the Woodshed, so when it's full the Greenhouse rests and stops growing until Berta uses some.
 
 Three grafting researches multiply each row's wood. **Grafting** multiplies it by 10 and appears with 10 rows, **Cleft grafting** multiplies it by 10 again and appears with 30 rows, **Bud grafting** multiplies it by 5 and appears with 60 rows. With all three a row gives 12,500 logs per second.
 
@@ -30,14 +30,14 @@ The Machine, though, grows much faster than the rows, and near the end of the ac
 Two researches get more toothpicks out of every log without adding sawdust. **Thin bite** triples them and **Straight grain** adds another 50 percent.
 
 ## Acacias
-The **Toothpick acacia** research unlocks a tree that grows finished toothpicks instead of thorns. Acacias need no wood, skip the Machine's stages and use no power. Each acacia takes one hectare of land. You start with 20 hectares, buy 10 at a time and can reach 300 at most.
+The **Toothpick acacia** research unlocks a tree that grows finished toothpicks instead of thorns. Acacias need no wood, skip the Machine's stages and use no power. Each acacia takes one hectare of land. You start with 20 hectares, buy 10 at a time and can reach 300 at most. The acacias' toothpicks also go into the Warehouse, and when it's full only as many arrive as you sell.
 
 With the **Seed-pick** research, which appears once you have 10 acacias, part of the acacias' toothpicks can be planted instead of sold. You choose how many to plant, from none up to half, and every time you've planted enough a new acacia is born without paying for it. It's a choice between growing more later and selling more now.
 
 ## The world market
 The **International mergers** research adds three global giants to buy at the bottom of the Factory tab, Kiyoshi, Palillos and Global Picks. Buying them all brings your market share to 100 percent and triggers the "Monopoly" event.
 
-Other researches raise the limits of the previous act. **Global brand** raises the maximum ad campaigns from 25 to 50. **Hardened gears** raises the maximum levels per stage from 30 to 45 and **Reinforced frame** from 45 to 60. **Riverside shed** raises the maximum stations per stage from 80 to 150. **Suggestion box** and **Night school** each double your Ideas per second.
+Other researches raise the limits of the previous act. **Global brand** raises the maximum ad campaigns from 25 to 50. **Hardened gears** raises the maximum levels per stage from 30 to 45 and **Reinforced frame** from 45 to 60. **Riverside shed** raises the maximum stations per stage from 80 to 150. **Tall shelves**, which appears when the Warehouse reaches level 18, doubles what the Warehouse holds at every level. **Suggestion box** and **Night school** each double your Ideas per second.
 
 ## How it ends
 The **Wood Wide Web** research appears when you have 30 nodes, 200 rows and make 100 million toothpicks per second. It multiplies both Ideas per second and the Ideas total by 5.

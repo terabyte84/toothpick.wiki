@@ -2,7 +2,7 @@
 
 Toothpick Inc.'s achievements are **Google Play Games** achievements. To see them open the game menu and tap Achievements in the Google Play Games box, after signing in. The game counts your progress even if you haven't signed in and sends it to Google as soon as you connect.
 
-There are 33 in all. Those of the first act and those for the whole game are visible right away. The others stay hidden until you unlock them, so they don't spoil the story. When you reach the Last Toothpick the game shows you every hidden one you haven't earned yet.
+There are 34 in all. Those of the first act and those for the whole game are visible right away. The others stay hidden until you unlock them, so they don't spoil the story. When you reach the Last Toothpick the game shows you every hidden one you haven't earned yet.
 
 ## Visible achievements
 
@@ -77,8 +77,11 @@ For **All research** watch out for the researches that disappear if you don't bu
 | Berta's song | Tap Berta until she sings you her whole song. | 25 |
 | Bankrupt... almost. | Go bankrupt for the first time. | 80 |
 | Final bankruptcy. | Make the cellar angry. | 100 |
+| To the rafters | Fill a Warehouse that holds at least 100 billion toothpicks. | 15 |
 
-How to get them is explained on the [Secrets](Secrets) page.
+How to get the first three is explained on the [Secrets](Secrets) page.
+
+**To the rafters** can only be earned in Acts I and II, because after that there's no Warehouse. You need the Warehouse at level 24, or 23 with the Tall shelves research, and then you have to fill it to the top. The easiest way is to raise the price until sales slow down. With the Wholesale research the Warehouse still fills up, because wholesalers only get what doesn't fit.
 
 </details>
 

@@ -15,6 +15,7 @@ In the tables the "When it appears" column lists the researches needed first and
 | Sharpened blades | Mechanics | After the Water wheel, with 150 toothpicks made | All stages become 30 percent faster. |
 | Technical office | Research | With 300 toothpicks sold | Unlocks Trust, which is spent on engineers to get Ideas every second or on archives to raise the Ideas total. |
 | Trusted supplier | Commerce | After 5 log purchases | Unlocks automatic log buying. |
+| Wholesale | Commerce | When the Warehouse reaches level 4 | Toothpicks that don't fit in the Warehouse go to wholesalers at half price, so Berta no longer slows down when it's full. |
 | Precision cut | Materials | After the Water wheel, with 1,500 toothpicks made | Every log gives 20 percent more toothpicks. |
 | Assembly line | Mechanics | After the Water wheel, with 1,500 toothpicks made | Every stage becomes a separate station working alongside the others. From then on extra stations can be bought. |
 | Sawdust boiler | Mechanics | After the Assembly line, with 6 kg of sawdust made | Unlocks boilers, which give power by burning sawdust. |
@@ -60,6 +61,7 @@ The **diary page** is a research you can buy several times, paid with Inspiratio
 | Research | Branch | When it appears | What it does |
 |----------|--------|-----------------|--------------|
 | Mycelial graft | Research | After Study the mold in the cellar | Unlocks the Mycelial network. You buy nodes with sawdust and each one brings Ideas every second. |
+| Tall shelves | Mechanics | After the Mycelial graft, when the Warehouse reaches level 18 | The Warehouse holds twice as much at every level. |
 | Sclerotia | Research | After the Mycelial graft, with 3 nodes | You buy sclerotia with sawdust and each one raises the Ideas total. |
 | Trained beavers | Biology | After the Mycelial graft | Peeling becomes a beaver colony. |
 | Sculptor termites | Biology | After the Trained beavers | Cutting becomes a termite colony. |

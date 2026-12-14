@@ -21,7 +21,7 @@ Cinque ricerche di biologia sostituiscono le macchine con animali addestrati. I 
 Una fase trasformata in colonia lavora al doppio della velocità e non consuma più energia. Al posto delle postazioni si comprano individui della specie, sempre a coppie. Quando tutte e cinque le fasi sono colonie arriva l'evento "La Berta respira". La bottega non ha più bisogno di corrente, il contratto con la rete elettrica viene disdetto e da lì l'energia non costa più niente.
 
 ## La Serra
-La ricerca **Betulla rapida** apre la scheda Serra, dove si coltiva il legno invece di comprarlo. Ogni **filare di betulle** fa crescere 25 tronchi al secondo e costa un po' più del precedente. La barra in cima alla scheda dice quale parte del legno usato dalla Macchina viene dalla Serra. Il resto si continua a comprare al mercato.
+La ricerca **Betulla rapida** apre la scheda Serra, dove si coltiva il legno invece di comprarlo. Ogni **filare di betulle** fa crescere 25 tronchi al secondo e costa un po' più del precedente. La barra in cima alla scheda dice quale parte del legno usato dalla Macchina viene dalla Serra. Il resto si continua a comprare al mercato. Il legno coltivato finisce nella Legnaia, quindi quando è piena la Serra si riposa e smette di crescere finché la Berta non ne consuma un po'.
 
 Tre ricerche di innesto moltiplicano il legno di ogni filare. **Innesti** lo moltiplica per 10 e compare con 10 filari, **Innesto a spacco** lo moltiplica ancora per 10 e compare con 30 filari, **Innesto a gemma** lo moltiplica per 5 e compare con 60 filari. Con tutti e tre un filare dà 12.500 tronchi al secondo.
 
@@ -30,14 +30,14 @@ La Macchina però cresce molto più in fretta dei filari, e verso la fine dell'a
 Due ricerche fanno uscire più stecchini da ogni tronco senza aumentare la segatura. **Morso sottile** li triplica e **Fibra dritta** li aumenta di un altro 50 per cento.
 
 ## Le acacie
-La ricerca **Acacia stecchinifera** sblocca un albero che fa crescere stecchini già finiti al posto delle spine. Le acacie non hanno bisogno di legno, non passano dalle fasi della Macchina e non consumano energia. Ogni acacia occupa un ettaro di terreno. Si parte da 20 ettari, se ne comprano 10 alla volta e si arriva al massimo a 300.
+La ricerca **Acacia stecchinifera** sblocca un albero che fa crescere stecchini già finiti al posto delle spine. Le acacie non hanno bisogno di legno, non passano dalle fasi della Macchina e non consumano energia. Ogni acacia occupa un ettaro di terreno. Si parte da 20 ettari, se ne comprano 10 alla volta e si arriva al massimo a 300. Anche gli stecchini delle acacie finiscono nel Magazzino, e quando è pieno ne arrivano solo quanti se ne vendono.
 
 Con la ricerca **Stecchino-seme**, che compare quando hai 10 acacie, una parte degli stecchini delle acacie può essere piantata invece che venduta. Scegli tu quanti piantarne, da niente fino alla metà, e ogni volta che ne hai piantati abbastanza nasce un'acacia nuova senza pagarla. È una scelta tra crescere di più in futuro e vendere di più subito.
 
 ## Il mercato mondiale
 La ricerca **Fusioni internazionali** aggiunge in fondo alla scheda Fabbrica tre colossi globali da comprare, Kiyoshi, Palillos e Global Picks. Comprandoli tutti la quota di mercato arriva al 100 per cento e scatta l'evento "Monopolio".
 
-Altre ricerche alzano i limiti dell'atto precedente. **Marchio mondiale** porta il massimo delle campagne pubblicitarie da 25 a 50. **Ingranaggi temprati** porta il massimo dei livelli di ogni fase da 30 a 45 e **Telaio rinforzato** da 45 a 60. **Capannone sul torrente** porta il massimo delle postazioni di ogni fase da 80 a 150. **Cassetta delle idee** e **Scuola serale** raddoppiano ciascuna le Idee al secondo.
+Altre ricerche alzano i limiti dell'atto precedente. **Marchio mondiale** porta il massimo delle campagne pubblicitarie da 25 a 50. **Ingranaggi temprati** porta il massimo dei livelli di ogni fase da 30 a 45 e **Telaio rinforzato** da 45 a 60. **Capannone sul torrente** porta il massimo delle postazioni di ogni fase da 80 a 150. **Scaffali alti**, che compare quando il Magazzino arriva al livello 18, raddoppia quanto contiene il Magazzino a ogni livello. **Cassetta delle idee** e **Scuola serale** raddoppiano ciascuna le Idee al secondo.
 
 ## Come finisce
 La ricerca **Wood Wide Web** compare quando hai 30 nodi, 200 filari e produci 100 milioni di stecchini al secondo. Moltiplica per 5 sia le Idee al secondo sia il totale Idee.

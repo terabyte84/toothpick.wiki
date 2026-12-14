@@ -9,7 +9,7 @@
 The cities slowly empty, without panic. People walk into the woods, stay there and say it feels good. Nobody needs money anymore, and the new currency is the toothpicks in your stock. The goal of this act is to turn the whole Earth into forest.
 
 ## What changes
-From here on there's no more money. Research and purchases are paid with the toothpicks in your stock, while the total of toothpicks made remains your score. Researches from the previous act that cost money and weren't bought disappear.
+From here on there's no more money. Research and purchases are paid with the toothpicks in your stock, while the total of toothpicks made remains your score. Researches from the previous act that cost money and weren't bought disappear. The Warehouse, the Woodshed and the Silo disappear too, so from here on your stocks have no limit.
 
 The Machine, the market and the acacias stop. Old Berta, though, doesn't stop working. Every second she keeps making the same toothpicks she made at the end of Act II, and she does it until the forests make twice as many. At that point the Network wraps around grandpa's old machine, Berta stops turning and the Machine tab disappears.
 

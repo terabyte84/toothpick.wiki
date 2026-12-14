@@ -2,7 +2,7 @@
 
 Gli obiettivi di Toothpick Inc. sono quelli di **Google Play Games**. Per vederli apri il menù del gioco e tocca Obiettivi nel riquadro Google Play Games, dopo aver fatto l'accesso. Il gioco conta i progressi anche se non hai fatto l'accesso e li manda a Google appena ti colleghi.
 
-In tutto sono 33. Quelli del primo atto e quelli che valgono per tutta la partita si vedono subito. Gli altri restano nascosti finché non li sblocchi, per non rovinarti la storia. Quando arrivi all'Ultimo Stecchino il gioco ti mostra tutti quelli nascosti che non hai ancora preso.
+In tutto sono 34. Quelli del primo atto e quelli che valgono per tutta la partita si vedono subito. Gli altri restano nascosti finché non li sblocchi, per non rovinarti la storia. Quando arrivi all'Ultimo Stecchino il gioco ti mostra tutti quelli nascosti che non hai ancora preso.
 
 ## Obiettivi visibili
 
@@ -77,8 +77,11 @@ Per **Tutte le ricerche** fai attenzione alle ricerche che spariscono se non le 
 | La canzone di Berta | Tocca la Berta finché non ti canta tutta la sua canzone. | 25 |
 | Bancarotta... quasi. | Finisci in bancarotta per la prima volta. | 80 |
 | Bancarotta definitiva. | Fai arrabbiare la cantina. | 100 |
+| Fino al soffitto | Riempi un Magazzino da almeno 100 miliardi di stecchini. | 15 |
 
-Come ottenerli è spiegato nella pagina [Segreti](Segreti).
+Come ottenere i primi tre è spiegato nella pagina [Segreti](Segreti).
+
+**Fino al soffitto** si prende negli Atti I e II, perché dopo il Magazzino non c'è più. Serve il Magazzino al livello 24, oppure al 23 con la ricerca Scaffali alti, e poi va riempito fino in cima. Il modo più semplice è alzare il prezzo finché le vendite non rallentano. Con la ricerca Vendita all'ingrosso il Magazzino si riempie comunque, perché ai grossisti va solo quello che non ci sta.
 
 </details>
 

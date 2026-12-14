@@ -39,7 +39,7 @@ On **Palm Sunday** a dove flies by with a toothpick in its beak.
 
 During **Easter week**, from the Monday after Palm Sunday to Easter Monday, a colorful egg shows up in the diorama every now and then, always with different colors, and stays there for 5 seconds.
 
-The sleigh, the dove and the egg come by every 5 to 10 minutes, only while you're playing with no cards, menu or animations open, and they're gone in a few seconds. If you tap them in time they give you toothpicks, which go straight into storage. How many is up to chance and can be up to 70 percent of what you already have in storage.
+The sleigh, the dove and the egg come by every 5 to 10 minutes, only while you're playing with no cards, menu or animations open, and they're gone in a few seconds. If you tap them in time they give you toothpicks, which go straight into your stock even when the Warehouse is full. How many is up to chance. In Acts I and II it can be up to a minute of production, after that up to 70 percent of what you already have in stock.
 
 </details>
 

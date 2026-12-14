@@ -29,15 +29,26 @@ Con i soldi e con le Idee si comprano poi ricerche, potenziamenti della Berta e 
 ## Le risorse
 | Risorsa | A cosa serve |
 |---------|--------------|
-| Stecchini | Sono il prodotto. Negli Atti I e II si vendono dal magazzino per fare soldi. |
+| Stecchini | Sono il prodotto. Negli Atti I e II aspettano nel Magazzino e si vendono da lì per fare soldi. |
 | Denaro | Arriva dalle vendite e paga tronchi, potenziamenti, ricerche ed energia. |
-| Tronchi | Sono la materia prima. Senza legno in magazzino la Macchina si ferma. |
-| Segatura | È lo scarto del taglio e non si vende. Fa funzionare caldaie e turbine. |
+| Tronchi | Sono la materia prima e stanno nella Legnaia. Senza legno la Macchina si ferma. |
+| Segatura | È lo scarto del taglio, non si vende e si tiene nel Silo. Fa funzionare caldaie e turbine. |
 | Energia | La Berta la consuma per lavorare. Se non basta, la produzione cala nella stessa misura. |
 | Idee | Pagano le ricerche. Si accumulano fino a un massimo che si chiama totale Idee. |
 | Ispirazione | Si raccoglie solo quando le Idee sono al totale e paga le pagine del diario del nonno e alcune ricerche creative. |
 | Fiducia | Arriva un punto a ogni traguardo di stecchini prodotti e si spende in ingegneri o archivi. |
 | Notorietà | Sale con le campagne pubblicitarie e ogni livello fa crescere la domanda. |
+
+## Magazzino, Legnaia e Silo
+Negli Atti I e II la merce non si ammucchia per terra. Nella scheda Bottega, insieme alla vendita, il riquadro Magazzini ha tre posti dove tenerla. Il **Magazzino** tiene gli stecchini pronti da vendere, la **Legnaia** i tronchi da lavorare e il **Silo** la segatura. Ognuno mostra il livello, quanta roba contiene su quanta ne può tenere e una barra. Il pulsante accanto lo porta al livello successivo. Al livello 0 c'è posto per 1.000 stecchini, un tronco e 10 kg di segatura. Ogni livello porta la capienza a 2, 5 e 10 volte quella di partenza, poi a 20, 50, 100 e così via.
+
+Quando il Magazzino è pieno la Berta non si ferma ma rallenta, e fa solo gli stecchini che servono a rimpiazzare quelli venduti. Nella scheda Macchina la produzione diventa arancione con la scritta "Rallenta, il Magazzino è pieno" e il pulsante Intaglia si disattiva finché i clienti non fanno un po' di posto. Per tornare a pieno ritmo ingrandisci il Magazzino oppure vendi più in fretta, abbassando il prezzo o con le campagne pubblicitarie.
+
+Quando la Legnaia è piena i tronchi non si comprano più, né a mano né con l'acquisto automatico, e il pulsante di acquisto dice "Legnaia piena". La segatura che non entra nel Silo si butta e sparisce, ma conta lo stesso nel totale di quella prodotta, che serve per sbloccare alcune ricerche.
+
+Con la ricerca **Vendita all'ingrosso**, che compare quando il Magazzino arriva al livello 4, la Berta non rallenta più. Gli stecchini che non entrano nel Magazzino vanno ai grossisti, che si prendono tutto ma pagano la metà. La metà si calcola sul prezzo che hai scelto, oppure su quello a cui il mercato comprerebbe tutta la produzione se è più basso, quindi alzare il prezzo non fa guadagnare di più con i grossisti. Quanto vendi e incassi così lo leggi sotto i Magazzini e nel Bilancio.
+
+Se avevi già una partita avviata prima dell'arrivo dei magazzini, li trovi già della misura giusta per tutto quello che avevi e una carta te lo spiega. I livelli successivi tocca a te comprarli.
 
 ## La Macchina
 La Berta lavora gli stecchini in cinque fasi, sempre nello stesso ordine. Nella **Sfogliatura** il tronco viene ammorbidito e tagliato in fogli sottili, nel **Taglio** i fogli diventano bastoncini, nell'**Appuntitura** si fanno le punte, nella **Levigatura** si tolgono le schegge e nella **Confezione** gli stecchini finiscono nelle scatolette.
@@ -75,10 +86,10 @@ Quando le Idee arrivano al totale non vanno sprecate. Da quel momento raccogli *
 ## Il mercato
 Quando vendi i primi mille stecchini arriva il primo cliente, e in fondo alla scheda Bottega compaiono due riquadri nuovi. Nella **Notorietà** compri campagne pubblicitarie e ogni livello moltiplica la domanda per 1,4. Nella **Quota di mercato** vedi quale parte degli stecchini venduti nel mondo porta il tuo marchio. Più avanti, con le ricerche Esportazione e Acquisizioni, puoi vendere in tutto il mondo e comprare i concorrenti. Ogni concorrente comprato fa salire la quota e la domanda.
 
-Con la ricerca Fornitore di fiducia arriva l'**acquisto automatico** dei tronchi. Il legno che serve alla Macchina lo compra sempre, solo lo stretto necessario quando il prezzo è alto. Quando il prezzo è più basso della media dell'ultimo minuto fa anche scorta, ma ci spende al massimo metà dell'incasso e l'altra metà resta in cassa. Si mette in pausa quando in magazzino hai già tronchi per almeno un minuto di lavoro e si può spegnere con il suo interruttore se preferisci comprare a mano.
+Con la ricerca Fornitore di fiducia arriva l'**acquisto automatico** dei tronchi. Tiene sempre piena almeno un quarto della Legnaia e per arrivarci compra a qualunque prezzo. Quando il prezzo è più basso della media dell'ultimo minuto la riempie fino in cima, ma per questa scorta spende al massimo metà dell'incasso e l'altra metà resta in cassa. Con la Legnaia piena si mette in pausa e si può spegnere con il suo interruttore se preferisci comprare a mano.
 
 ## Quando chiudi il gioco
-Mentre l'app è chiusa la bottega continua a lavorare al 25 per cento della velocità per un massimo di 10 minuti. Le ricerche Turno di notte allungano questo tempo di 10 minuti per ogni livello, fino a un'ora, e le ricerche Caposquadra fidato alzano la velocità del 5 per cento per ogni livello, fino alla metà della velocità normale. Quando torni, una finestra ti dice quanto hai prodotto nel frattempo.
+Mentre l'app è chiusa la bottega continua a lavorare al 25 per cento della velocità per un massimo di 10 minuti. Le ricerche Turno di notte allungano questo tempo di 10 minuti per ogni livello, fino a un'ora, e le ricerche Caposquadra fidato alzano la velocità del 5 per cento per ogni livello, fino alla metà della velocità normale. Quando torni, una finestra ti dice quanto hai prodotto nel frattempo. Se intanto il Magazzino si è riempito, ti dice anche dopo quanto tempo è successo.
 
 ## Salvataggi e menù
 La partita si salva da sola ogni 30 secondi e ogni volta che esci dal gioco. Mentre il menù è aperto il gioco resta fermo, quindi puoi cambiare le impostazioni con calma senza perdere produzione. In cima al menù ci sono quattro schede.

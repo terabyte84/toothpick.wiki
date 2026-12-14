@@ -15,6 +15,7 @@ Nelle tabelle la colonna "Quando compare" indica le ricerche che servono prima e
 | Lame affilate | Meccanica | Dopo la Ruota idraulica, con 150 stecchini prodotti | Tutte le fasi diventano più veloci del 30 per cento. |
 | Ufficio tecnico | Ricerca | Con 300 stecchini venduti | Sblocca la Fiducia, che si spende in ingegneri per avere Idee ogni secondo o in archivi per alzare il totale Idee. |
 | Fornitore di fiducia | Commercio | Dopo 5 acquisti di tronchi | Sblocca l'acquisto automatico dei tronchi. |
+| Vendita all'ingrosso | Commercio | Quando il Magazzino arriva al livello 4 | Gli stecchini che non entrano nel Magazzino vanno ai grossisti a metà prezzo, così la Berta non rallenta più quando è pieno. |
 | Taglio di precisione | Materiali | Dopo la Ruota idraulica, con 1.500 stecchini prodotti | Ogni tronco dà il 20 per cento di stecchini in più. |
 | Catena di montaggio | Meccanica | Dopo la Ruota idraulica, con 1.500 stecchini prodotti | Ogni fase diventa una postazione separata che lavora insieme alle altre. Da lì si possono comprare postazioni in più. |
 | Caldaia a segatura | Meccanica | Dopo la Catena di montaggio, con 6 kg di segatura prodotta | Sblocca le caldaie, che danno energia bruciando segatura. |
@@ -60,6 +61,7 @@ La **pagina del diario** è una ricerca che si può comprare più volte e che si
 | Ricerca | Ramo | Quando compare | Cosa fa |
 |---------|------|----------------|---------|
 | Innesto micelico | Ricerca | Dopo Studia la muffa in cantina | Sblocca la Rete micelica. Si comprano nodi pagandoli in segatura e ognuno porta Idee ogni secondo. |
+| Scaffali alti | Meccanica | Dopo l'Innesto micelico, quando il Magazzino arriva al livello 18 | Il Magazzino contiene il doppio a ogni livello. |
 | Sclerozi | Ricerca | Dopo l'Innesto micelico, con 3 nodi | Si comprano sclerozi pagandoli in segatura e ognuno alza il totale Idee. |
 | Castori addestrati | Biologia | Dopo l'Innesto micelico | La Sfogliatura diventa una colonia di castori. |
 | Termiti scultrici | Biologia | Dopo i Castori addestrati | Il Taglio diventa una colonia di termiti. |

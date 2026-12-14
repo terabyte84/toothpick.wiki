@@ -29,15 +29,26 @@ With money and Ideas you then buy research, upgrades for Berta and power sources
 ## Resources
 | Resource | What it's for |
 |----------|---------------|
-| Toothpicks | The product. In Acts I and II they're sold from your stock to make money. |
+| Toothpicks | The product. In Acts I and II they wait in the Warehouse and are sold from there to make money. |
 | Money | Comes from sales and pays for logs, upgrades, research and power. |
-| Logs | The raw material. With no wood in stock the Machine stops. |
-| Sawdust | The waste from cutting, and it can't be sold. It runs boilers and turbines. |
+| Logs | The raw material, kept in the Woodshed. With no wood the Machine stops. |
+| Sawdust | The waste from cutting. It can't be sold and is kept in the Silo. It runs boilers and turbines. |
 | Power | Berta uses it to work. If there isn't enough, production drops by the same share. |
 | Ideas | They pay for research. They pile up to a maximum called the Ideas total. |
 | Inspiration | Gathered only while Ideas are at their total, it pays for the pages of grandpa's diary and some creative research. |
 | Trust | You get a point at every milestone of toothpicks made and spend it on engineers or archives. |
 | Notoriety | It grows with ad campaigns, and every level raises demand. |
+
+## Warehouse, Woodshed and Silo
+In Acts I and II goods no longer pile up on the floor. In the Workshop tab, together with sales, the Storage box has three places to keep them. The **Warehouse** holds the toothpicks ready to sell, the **Woodshed** the logs to work and the **Silo** the sawdust. Each one shows its level, how much it holds out of how much it can take and a bar. The button next to it takes it to the next level. At level 0 there's room for 1,000 toothpicks, one log and 10 kg of sawdust. Every level brings the capacity to 2, 5 and 10 times the starting one, then 20, 50, 100 and so on.
+
+When the Warehouse is full Berta doesn't stop but slows down, and only makes the toothpicks needed to replace the ones you sell. In the Machine tab production turns orange with the words "Slowing down, the Warehouse is full", and the Carve button is disabled until customers make some room. To get back to full speed, enlarge the Warehouse or sell faster, by lowering the price or with ad campaigns.
+
+When the Woodshed is full no more logs are bought, neither by hand nor automatically, and the buy button says "Woodshed full". Sawdust that doesn't fit in the Silo is thrown away and disappears, but it still counts towards the total sawdust made, which some researches need to unlock.
+
+With the **Wholesale** research, which appears when the Warehouse reaches level 4, Berta no longer slows down. Toothpicks that don't fit in the Warehouse go to wholesalers, who take everything but pay half. Half is worked out on the price you chose, or on the price at which the market would buy your whole output if that's lower, so raising the price doesn't earn you more from wholesalers. How much you sell and earn this way is shown under the Storage box and in the Balance.
+
+If you already had a game going before storage arrived, you'll find it already sized for everything you had, and a card explains it. The next levels are up to you.
 
 ## The Machine
 Berta works toothpicks in five stages, always in the same order. In **Peeling** the log is softened and cut into thin sheets, in **Cutting** the sheets become sticks, in **Pointing** the tips are made, in **Polishing** the splinters are removed and in **Packing** the toothpicks go into their little boxes.
@@ -75,10 +86,10 @@ When Ideas reach their total they aren't wasted. From then on you gather **Inspi
 ## The market
 When you sell your first thousand toothpicks the first customer arrives, and two new boxes appear at the bottom of the Workshop tab. In **Notoriety** you buy ad campaigns, and every level multiplies demand by 1.4. **Market share** shows how much of the toothpicks sold in the world carry your brand. Later on, with the Export and Acquisitions researches, you can sell worldwide and buy out your competitors. Every competitor you buy raises both your share and demand.
 
-The Trusted supplier research brings **automatic** log buying. It always buys the wood the Machine needs, only what's strictly needed when the price is high. When the price is below the average of the last minute it also stocks up, but it spends at most half of your income on that and the other half stays in your cash. It pauses when you already have logs for at least a minute of work, and it can be turned off with its switch if you'd rather buy by hand.
+The Trusted supplier research brings **automatic** log buying. It always keeps at least a quarter of the Woodshed full, and buys at any price to get there. When the price is below the average of the last minute it fills it to the top, but it spends at most half of your income on that and the other half stays in your cash. It pauses when the Woodshed is full, and it can be turned off with its switch if you'd rather buy by hand.
 
 ## When you close the game
-While the app is closed the workshop keeps working at 25 percent speed for up to 10 minutes. The Night shift researches add 10 minutes per level, up to an hour, and the Trusted foreman researches add 5 percent speed per level, up to half the normal speed. When you come back, a window tells you how much you made in the meantime.
+While the app is closed the workshop keeps working at 25 percent speed for up to 10 minutes. The Night shift researches add 10 minutes per level, up to an hour, and the Trusted foreman researches add 5 percent speed per level, up to half the normal speed. When you come back, a window tells you how much you made in the meantime. If the Warehouse filled up while you were away, it also tells you how long that took.
 
 ## Saves and menu
 The game saves by itself every 30 seconds and every time you leave. While the menu is open the game stays paused, so you can change settings calmly without losing production. At the top of the menu there are four tabs.

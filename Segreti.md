@@ -39,7 +39,7 @@ La **domenica delle Palme** passa una colomba con uno stecchino nel becco.
 
 Nella **settimana di Pasqua**, dal lunedì dopo le Palme fino a Pasquetta, nel diorama compare ogni tanto un uovo colorato, sempre con colori diversi, e resta lì per 5 secondi.
 
-Slitta, colomba e uovo arrivano ogni 5-10 minuti, solo mentre giochi senza carte, menù o animazioni aperti, e passano in pochi secondi. Se riesci a toccarli in tempo ti regalano stecchini, che vanno dritti in magazzino. Quanti sono lo decide il caso e possono arrivare fino al 70 per cento di quelli che hai già in magazzino.
+Slitta, colomba e uovo arrivano ogni 5-10 minuti, solo mentre giochi senza carte, menù o animazioni aperti, e passano in pochi secondi. Se riesci a toccarli in tempo ti regalano stecchini, che vanno dritti in magazzino anche quando il Magazzino è pieno. Quanti sono lo decide il caso. Negli Atti I e II possono arrivare fino a un minuto di produzione, dopo fino al 70 per cento di quelli che hai già in magazzino.
 
 </details>
 

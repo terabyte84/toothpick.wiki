@@ -9,7 +9,7 @@
 Le città si svuotano piano, senza panico. La gente va nei boschi, ci resta e dice che si sta bene. Il denaro non serve più a nessuno e la nuova moneta sono gli stecchini che hai in magazzino. L'obiettivo di questo atto è trasformare in bosco tutta la Terra.
 
 ## Cosa cambia
-Da qui in poi non ci sono più soldi. Ricerche e acquisti si pagano con gli stecchini che hai in magazzino, mentre il totale degli stecchini prodotti resta il tuo punteggio. Le ricerche dell'atto precedente che costavano soldi e non hai comprato spariscono.
+Da qui in poi non ci sono più soldi. Ricerche e acquisti si pagano con gli stecchini che hai in magazzino, mentre il totale degli stecchini prodotti resta il tuo punteggio. Le ricerche dell'atto precedente che costavano soldi e non hai comprato spariscono. Spariscono anche Magazzino, Legnaia e Silo, quindi da qui in poi le scorte non hanno più un limite.
 
 La Macchina, il mercato e le acacie si fermano. La vecchia Berta però non smette di lavorare. Ogni secondo continua a fare gli stessi stecchini che faceva alla fine dell'Atto II, e li fa finché le foreste non ne producono il doppio di lei. A quel punto la Rete avvolge la vecchia macchina del nonno, la Berta smette di girare e la scheda Macchina sparisce.
 
