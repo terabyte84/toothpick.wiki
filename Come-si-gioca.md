@@ -48,7 +48,7 @@ Quando la Legnaia è piena i tronchi non si comprano più, né a mano né con l'
 
 Con la ricerca **Vendita all'ingrosso**, che compare quando il Magazzino arriva al livello 4, la Berta non rallenta più. Gli stecchini che non entrano nel Magazzino vanno ai grossisti, che si prendono tutto ma pagano la metà. La metà si calcola sul prezzo che hai scelto, oppure su quello a cui il mercato comprerebbe tutta la produzione se è più basso, quindi alzare il prezzo non fa guadagnare di più con i grossisti. Quanto vendi e incassi così lo leggi sotto i Magazzini e nel Bilancio.
 
-Se avevi già una partita avviata prima dell'arrivo dei magazzini, li trovi già della misura giusta per tutto quello che avevi e una carta te lo spiega. I livelli successivi tocca a te comprarli.
+Se avevi già una partita avviata prima dell'arrivo dei magazzini, li trovi già della misura giusta per tutto quello che avevi. I livelli successivi tocca a te comprarli.
 
 ## La Macchina
 La Berta lavora gli stecchini in cinque fasi, sempre nello stesso ordine. Nella **Sfogliatura** il tronco viene ammorbidito e tagliato in fogli sottili, nel **Taglio** i fogli diventano bastoncini, nell'**Appuntitura** si fanno le punte, nella **Levigatura** si tolgono le schegge e nella **Confezione** gli stecchini finiscono nelle scatolette.

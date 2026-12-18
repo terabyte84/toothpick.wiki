@@ -43,7 +43,7 @@ Quanto piove lo decidono le **Precipitazioni**, nel riquadro accanto alle falde.
 
 Nel diorama si vedono le nuvole, che aumentano a ogni livello delle Precipitazioni, i laghi che crescono con l'acqua delle falde e le foreste che ingialliscono in siccità.
 
-Se avevi già una partita nell'Atto III prima dell'arrivo delle falde, le trovi già scavate su misura per il bosco che hai e piene. Una carta te lo spiega.
+Se avevi già una partita nell'Atto III prima dell'arrivo delle falde, le trovi già scavate su misura per il bosco che hai e piene.
 
 ## Gli strati della Terra
 La barra "Terra trasformata" mostra quanta parte del pianeta è già diventata bosco ed è divisa in tre strati.

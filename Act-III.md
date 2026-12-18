@@ -43,7 +43,7 @@ How much it rains is decided by **Rainfall**, in the tile next to the aquifers. 
 
 In the diorama you can see the clouds, which grow in number with every Rainfall level, the lakes that grow with the water in the aquifers and the forests turning yellow in a drought.
 
-If you already had a game in Act III before aquifers arrived, you'll find them already dug to fit your woods, and full. A card explains it.
+If you already had a game in Act III before aquifers arrived, you'll find them already dug to fit your woods, and full.
 
 ## The Earth's layers
 The "Earth transformed" bar shows how much of the planet has already become forest and is split into three layers.

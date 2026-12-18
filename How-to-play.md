@@ -48,7 +48,7 @@ When the Woodshed is full no more logs are bought, neither by hand nor automatic
 
 With the **Wholesale** research, which appears when the Warehouse reaches level 4, Berta no longer slows down. Toothpicks that don't fit in the Warehouse go to wholesalers, who take everything but pay half. Half is worked out on the price you chose, or on the price at which the market would buy your whole output if that's lower, so raising the price doesn't earn you more from wholesalers. How much you sell and earn this way is shown under the Storage box and in the Balance.
 
-If you already had a game going before storage arrived, you'll find it already sized for everything you had, and a card explains it. The next levels are up to you.
+If you already had a game going before storage arrived, you'll find it already sized for everything you had. The next levels are up to you.
 
 ## The Machine
 Berta works toothpicks in five stages, always in the same order. In **Peeling** the log is softened and cut into thin sheets, in **Cutting** the sheets become sticks, in **Pointing** the tips are made, in **Polishing** the splinters are removed and in **Packing** the toothpicks go into their little boxes.
