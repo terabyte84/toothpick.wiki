@@ -104,6 +104,8 @@ From Act III money no longer exists, so every research that costs money and that
 | Three Furrows a Turn | Biology | After Lathe at Full Turn, while old Berta still works | Berta plants three forests every 3 seconds. |
 | Forest care | Biology | After Lignification, with 60 forests | Unlocks Spore swarms, Canopies and Clearings. |
 | Oaks | Biology | After Forest care | Unlocks tree species, starting with oaks. |
+| Green sneeze | Biology | After Lignification, with the aquifers at level 5 (the card shows up, locked, from level 2) | Rainfall goes to level 1, and from there the next levels can be bought. |
+| Weeping willows | Biology | After Oaks and Green sneeze | Unlocks willows. |
 | Sequoias | Biology | After Oaks, with 50,000 forests | Unlocks sequoias. |
 | Baobabs | Biology | After Sequoias, with 200,000 forests | Unlocks baobabs. |
 | Sylvans | Biology | After Oaks | Unlocks sylvans, who are paid in sawdust. |

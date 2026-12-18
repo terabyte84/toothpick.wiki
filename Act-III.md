@@ -30,9 +30,20 @@ When you have 60 forests the **Forest care** research appears. It opens three pu
 **Spore swarms** make forests harvest biomass faster, 15 percent more per level. **Canopies** get more toothpicks out of every ton of biomass, again 15 percent more per level. **Clearings** double the maximum number of forests.
 
 ## Tree species and Sylvans
-The **Oaks** research opens tree species. Each species is bought in levels paid with toothpicks and has its own effect. Oaks raise the toothpicks made by 5 percent per level and are cheap, so they're bought often. **Sequoias** unlock with their own research once you have 50,000 forests and raise the maximum number of forests by 2 percent per level. **Baobabs** unlock with their research at 200,000 forests and raise sawdust by 15 percent per level.
+The **Oaks** research opens tree species. Each species is bought in levels paid with toothpicks and has its own effect. Oaks raise the toothpicks made by 5 percent per level and are cheap, so they're bought often. **Willows** unlock with the Weeping willows research, after Oaks and Green sneeze, and raise Rainfall by 1 percent per level. **Sequoias** unlock with their own research once you have 50,000 forests and raise the maximum number of forests by 2 percent per level. **Baobabs** unlock with their research at 200,000 forests and raise sawdust by 15 percent per level.
 
 The **Sylvans** research unlocks the people who went into the woods with the Quiet and now take care of them. Sylvans are paid in sawdust and each one makes forests 2 percent faster. Since the Network's nodes are also paid in sawdust, you have to choose between faster forests and more Ideas.
+
+## Rain, drought and aquifers
+As soon as you plant the first forests the planet starts alternating two minutes of rain and two of drought. At the top of the **Aquifers** card, in the Forest tab, you can read the season and how long until it changes. Every forest drinks one cubic metre of water per second. When it rains the forests get all the water they want and the aquifers fill up. In a drought the rain covers half and the rest comes from the aquifers. If the aquifers run dry before the rain returns, the forests grow and make toothpicks at half speed.
+
+Aquifers are expanded in levels paid with toothpicks. At level 1 they hold 1,000 cubic metres, and every level brings the capacity to 2, 5 and 10 times the starting one, then 20, 50, 100 and so on. The more forests you plant, the more water you need to get through the drought. In the Balance, the Aquifers group shows how much water flows in or out every second and how long the aquifers take to fill from empty or to drain from full. During the season it also tells you how long until they're full or empty.
+
+How much it rains is decided by **Rainfall**, in the tile next to the aquifers. At first the rain fills empty level 5 aquifers in 200 seconds. The **Green sneeze** research, which appears with the aquifers at level 5, brings Rainfall to level 1, and from there the next levels are bought with toothpicks. Every level brings more rain, and from level 3 on every level multiplies the rain by 10. Willows add another 1 percent per level.
+
+In the diorama you can see the clouds, which grow in number with every Rainfall level, the lakes that grow with the water in the aquifers and the forests turning yellow in a drought.
+
+If you already had a game in Act III before aquifers arrived, you'll find them already dug to fit your woods, and full. A card explains it.
 
 ## The Earth's layers
 The "Earth transformed" bar shows how much of the planet has already become forest and is split into three layers.
@@ -62,6 +73,7 @@ When the Earth is 100 percent transformed the **Gravitational Catapult** researc
 | Event | When it arrives |
 |-------|-----------------|
 | The Forest | At the start of the act, to explain how to play. |
+| The sky turns off the tap | At the first drought with forests planted. It explains how aquifers work. |
 | Grandpa knew | At 20 percent of the Earth. |
 | The cities | At 50 percent of the Earth. |
 | The buried forest | At 75 percent of the Earth. |
@@ -74,5 +86,7 @@ Plant a lot at the start of the act, because new forests are the growth of every
 When forests reach their maximum you have to choose between Clearings, which let you plant more forests, and Spore swarms and Canopies, which make the ones you have better. Look at the prices and buy whatever costs least for what it gives.
 
 Oaks are cheap and bought often, so they're the right purchase while you wait to afford the rest.
+
+Expand the aquifers as you plant. If the Balance says full aquifers drain in less than two minutes, you'll spend the end of every drought at half speed.
 
 </details>

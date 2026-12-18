@@ -104,6 +104,8 @@ Dall'Atto III i soldi non esistono più, quindi le ricerche che costano soldi e 
 | Tre solchi per giro | Biologia | Dopo Tornio a pieno giro, finché la vecchia Berta lavora | La Berta pianta tre foreste ogni 3 secondi. |
 | Cura del bosco | Biologia | Dopo la Lignificazione, con 60 foreste | Sblocca Sciami di spore, Chiome e Radure. |
 | Querce | Biologia | Dopo la Cura del bosco | Sblocca le specie arboree, a cominciare dalle querce. |
+| Starnuto verde | Biologia | Dopo la Lignificazione, con le falde al livello 5 (la carta compare, bloccata, dal livello 2) | Le Precipitazioni passano al livello 1 e da lì si possono comprare i livelli successivi. |
+| Salici piangenti | Biologia | Dopo le Querce e lo Starnuto verde | Sblocca i salici. |
 | Sequoie | Biologia | Dopo le Querce, con 50.000 foreste | Sblocca le sequoie. |
 | Baobab | Biologia | Dopo le Sequoie, con 200.000 foreste | Sblocca i baobab. |
 | Silvani | Biologia | Dopo le Querce | Sblocca i silvani, che si pagano in segatura. |

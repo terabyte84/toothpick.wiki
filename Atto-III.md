@@ -30,9 +30,20 @@ Quando hai 60 foreste compare la ricerca **Cura del bosco**. Apre tre acquisti c
 Gli **Sciami di spore** fanno raccogliere biomassa più in fretta, il 15 per cento in più a ogni livello. Le **Chiome** fanno uscire più stecchini da ogni tonnellata di biomassa, sempre il 15 per cento in più a ogni livello. Le **Radure** raddoppiano il massimo delle foreste.
 
 ## Specie arboree e Silvani
-La ricerca **Querce** apre le specie arboree. Ogni specie si compra a livelli pagando in stecchini e ha un effetto suo. Le querce aumentano del 5 per cento gli stecchini prodotti a ogni livello e costano poco, quindi si comprano spesso. Le **Sequoie** si sbloccano con l'omonima ricerca quando hai 50.000 foreste e alzano del 2 per cento il massimo delle foreste a ogni livello. I **Baobab** si sbloccano con la loro ricerca a 200.000 foreste e aumentano del 15 per cento la segatura a ogni livello.
+La ricerca **Querce** apre le specie arboree. Ogni specie si compra a livelli pagando in stecchini e ha un effetto suo. Le querce aumentano del 5 per cento gli stecchini prodotti a ogni livello e costano poco, quindi si comprano spesso. I **Salici** si sbloccano con la ricerca Salici piangenti, dopo le Querce e lo Starnuto verde, e aumentano dell'1 per cento le Precipitazioni a ogni livello. Le **Sequoie** si sbloccano con l'omonima ricerca quando hai 50.000 foreste e alzano del 2 per cento il massimo delle foreste a ogni livello. I **Baobab** si sbloccano con la loro ricerca a 200.000 foreste e aumentano del 15 per cento la segatura a ogni livello.
 
 La ricerca **Silvani** sblocca le persone che sono andate nel bosco con la Quiete e ora se ne prendono cura. I silvani si pagano in segatura e ognuno rende le foreste più veloci del 2 per cento. Visto che anche i nodi della Rete si pagano in segatura, devi scegliere tra foreste più veloci e Idee in più.
+
+## Pioggia, siccità e falde
+Appena pianti le prime foreste il pianeta comincia ad alternare due minuti di pioggia e due di siccità. In cima alla card **Falde**, nella scheda Foresta, leggi la stagione e quanto manca al cambio. Ogni foresta beve un metro cubo d'acqua al secondo. Con la pioggia le foreste hanno tutta l'acqua che vogliono e le falde si riempiono. In siccità la pioggia basta per metà e il resto lo prendono dalle falde. Se le falde si svuotano prima che torni a piovere, le foreste crescono e producono stecchini a metà velocità.
+
+Le falde si allargano a livelli pagando in stecchini. Al livello 1 tengono 1.000 metri cubi e ogni livello porta la capienza a 2, 5 e 10 volte quella di partenza, poi a 20, 50, 100 e così via. Più foreste pianti, più acqua serve per arrivare alla fine della siccità. Nel Bilancio il gruppo Falde dice quanta acqua entra o esce ogni secondo e in quanto tempo le falde si riempiono da vuote o si svuotano da piene. Durante la stagione dice anche tra quanto saranno piene o vuote.
+
+Quanto piove lo decidono le **Precipitazioni**, nel riquadro accanto alle falde. All'inizio la pioggia riempie in 200 secondi delle falde vuote al livello 5. La ricerca **Starnuto verde**, che compare con le falde al livello 5, porta le Precipitazioni al livello 1 e da lì gli altri livelli si comprano in stecchini. Ogni livello fa piovere di più e dal livello 3 in poi ogni livello moltiplica la pioggia per 10. I Salici aggiungono un altro 1 per cento a livello.
+
+Nel diorama si vedono le nuvole, che aumentano a ogni livello delle Precipitazioni, i laghi che crescono con l'acqua delle falde e le foreste che ingialliscono in siccità.
+
+Se avevi già una partita nell'Atto III prima dell'arrivo delle falde, le trovi già scavate su misura per il bosco che hai e piene. Una carta te lo spiega.
 
 ## Gli strati della Terra
 La barra "Terra trasformata" mostra quanta parte del pianeta è già diventata bosco ed è divisa in tre strati.
@@ -62,6 +73,7 @@ Quando la Terra è trasformata al 100 per cento compare la ricerca **Catapulta g
 | Evento | Quando arriva |
 |--------|---------------|
 | La Foresta | All'inizio dell'atto, per spiegare come si gioca. |
+| Il cielo chiude i rubinetti | Alla prima siccità con le foreste piantate. Spiega come funzionano le falde. |
 | Il nonno sapeva | Al 20 per cento della Terra. |
 | Le città | Al 50 per cento della Terra. |
 | Il bosco sepolto | Al 75 per cento della Terra. |
@@ -74,5 +86,7 @@ All'inizio dell'atto conviene piantare tanto, perché le foreste nuove sono la c
 Quando le foreste hanno raggiunto il massimo devi scegliere tra le Radure, che ti fanno piantare altre foreste, e Sciami di spore e Chiome, che rendono migliori quelle che hai. Guarda i prezzi e compra quello che costa meno rispetto a quello che rende.
 
 Le querce costano poco e si comprano spesso, quindi sono l'acquisto giusto mentre aspetti di poterti permettere il resto.
+
+Allarga le falde man mano che pianti. Se nel Bilancio le falde piene si svuotano in meno di due minuti, la fine di ogni siccità la passerai a metà velocità.
 
 </details>
